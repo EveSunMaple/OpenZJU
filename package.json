@@ -36,15 +36,15 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@astrojs/sitemap": "3.7.4",
-    "@heroui/styles": "3.2.7",
-    "@iconify-json/lucide": "1.2.151",
-    "@swup/a11y-plugin": "5.2.1",
+    "@astrojs/sitemap": "3.7.7",
+    "@heroui/styles": "3.2.8",
+    "@iconify-json/lucide": "1.2.164",
+    "@swup/a11y-plugin": "5.2.2",
     "@swup/head-plugin": "2.3.1",
     "@swup/preload-plugin": "3.2.12",
     "@swup/scroll-plugin": "4.0.0",
     "@vercel/analytics": "2.0.1",
-    "astro": "7.4.5",
+    "astro": "7.4.14",
     "astro-icon": "1.2.0",
     "swup": "4.10.0"
   },
