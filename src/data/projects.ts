@@ -1818,4 +1818,407 @@ export const projects = [
     category: "work",
     tags: ["DeepSeek Harness", "插件", "AI"],
   },
+  {
+    slug: "qiushi-city",
+    name: "GTA：求是之城",
+    description:
+      "以浙江大学玉泉校区为舞台的 3D 开放世界网页游戏，可骑电驴赶早八、接讲义，也有载具、任务与追逐玩法。",
+    repo: "jc371115833-cmd/qiushi-city",
+    category: "life",
+    tags: ["校园", "游戏", "3D", "Three.js"],
+    links: {
+      website: "https://qiushicity.huiniu.top",
+    },
+  },
+  {
+    slug: "pixelzju",
+    name: "像素浙大 PixelZJU",
+    description:
+      "把紫金港与玉泉做成 2.5D 像素校园小游戏，可骑车赶早八、坐小白车、找猫，并支持多人联机。",
+    repo: "Jiao77/PixelZJU",
+    category: "life",
+    tags: ["校园", "游戏", "多人联机"],
+    links: {
+      website: "https://zju.jiao77.com/",
+    },
+  },
+  {
+    slug: "gta-chess",
+    name: "臭棋篓子杯 GTA-chess",
+    description:
+      "支持好友房间、观战与多档人机的网页中国象棋，还有 15 张咒术回战主题技能卡可以互轰。",
+    repo: "Reedrift/GTA-chess",
+    category: "life",
+    tags: ["中国象棋", "网页游戏", "AI 对战"],
+    links: {
+      website: "https://chess.toudens.com",
+    },
+  },
+  {
+    slug: "physstudio",
+    name: "PhysStudio",
+    description:
+      "浙江大学 ZJU3DV 团队的开源物理仿真项目，用可运行的三维场景复现图形学论文中的物理方法。",
+    repo: "zju3dv/PhysStudio",
+    category: "research",
+    tags: ["物理仿真", "计算机图形学", "三维视觉"],
+    links: {
+      website: "https://zju3dv.github.io/PhysStudio",
+    },
+    featured: true,
+  },
+  {
+    slug: "shoal",
+    name: "Shoal",
+    description:
+      "开源协作式 AI 科学探索平台，每个人都能提出问题、提交结果，让探索过程可复现、可质疑、可接力。",
+    repo: "ScienceGradient/shoal",
+    category: "research",
+    tags: ["AI", "科研", "开源", "协作"],
+    links: {
+      website: "https://shoal.club",
+    },
+  },
+  {
+    slug: "holograph",
+    name: "Holograph",
+    description:
+      "把 Markdown 或 LaTeX 解答用神经网络逐笔写成手写稿，可输出 iPad 风格 PDF、纸张照片或扫描件。",
+    repo: "Feynman724/holograph",
+    category: "study",
+    tags: ["手写", "LaTeX", "神经网络"],
+    links: {
+      website: "https://blog.oppenheimer123.xyz/projects/holograph/",
+    },
+  },
+  {
+    slug: "dsh-zotero-reader",
+    name: "Zotero 伴读",
+    description:
+      "把 Zotero 文献阅读接入 DeepSeek Harness 的插件，支持带页码问答、划词翻译解释与批注双向同步。",
+    repo: "minhaoli/dsh-zotero-reader",
+    category: "research",
+    tags: ["Zotero", "DeepSeek Harness", "文献阅读", "插件"],
+    links: {
+      website: "https://www.npmjs.com/package/dsh-zotero-reader",
+    },
+  },
+  {
+    slug: "gavel",
+    name: "Gavel",
+    description:
+      "多模型协作的 AI 编程桌面工作台，把定需求、出方案、实现与复核串成可配置、可拍板的流程。",
+    repo: "serein6174/gavel",
+    category: "work",
+    tags: ["AI 编程", "多模型", "桌面端"],
+    links: {
+      download: "https://github.com/serein6174/gavel/releases/latest",
+    },
+  },
+  {
+    slug: "7note",
+    name: "7note",
+    description:
+      "只有 3.4 MB 的 macOS 原生 Markdown 编辑器，支持 SSH 编辑远端文件、AI 公式渲染与导出 Word。",
+    repo: "Z7777777ZZ/7note",
+    category: "work",
+    tags: ["Markdown", "编辑器", "macOS"],
+    links: {
+      download: "https://github.com/Z7777777ZZ/7note/releases/latest",
+    },
+  },
+  {
+    slug: "hidesign",
+    name: "HiDesign",
+    description:
+      "面向产品团队的开源原型设计工具，覆盖需求梳理、线框图和可交互 HTML 原型的完整流程。",
+    repo: "YujxZJCN/HiDesign",
+    category: "work",
+    tags: ["原型设计", "产品设计", "开源"],
+  },
+  {
+    slug: "crossflow",
+    name: "Crossflow",
+    description:
+      "在 Windows 与 macOS 间共享一套键鼠、剪贴板和文件的低延迟 P2P 工具，支持多设备组网与加密。",
+    repo: "Lokilankaaa/crossflow",
+    category: "work",
+    tags: ["键鼠共享", "跨平台", "文件传输", "Rust"],
+    links: {
+      download: "https://github.com/Lokilankaaa/crossflow/releases/latest",
+    },
+  },
+  {
+    slug: "aligning-me",
+    name: "aligning-me",
+    description:
+      "让 AI 按照你已有的知识和想弄懂的目标来调整讲解方式的 Agent Skill，专治模型越来越不说人话。",
+    repo: "luvssin/aligning-me",
+    category: "work",
+    tags: ["AI", "Skill", "提示词"],
+  },
+  {
+    slug: "aifork",
+    name: "AIFork",
+    description:
+      "在 ChatGPT、Gemini 与 DeepSeek 对话旁展开思维白板的浏览器扩展，支持划词摘录、批注连线和导出。",
+    repo: "accclarkson177-svg/aifork",
+    category: "work",
+    tags: ["浏览器扩展", "AI", "笔记", "思维白板"],
+    links: {
+      website: "https://acxikaly.top/aifork/",
+    },
+  },
+  {
+    slug: "kirireadest",
+    name: "KiriReadest",
+    description:
+      "面向外语阅读的开源电子书阅读器，支持 AI 语境释义、跨书单词笔记与 WebDAV 阅读进度同步。",
+    repo: "kiri603/KiriReadest",
+    category: "study",
+    tags: ["电子书", "外语学习", "阅读器", "AI"],
+    links: {
+      download: "https://github.com/kiri603/KiriReadest/releases/latest",
+    },
+  },
+  {
+    slug: "zju-credit-filter",
+    name: "浙大选课学分筛选",
+    description:
+      "浙大本科教务网的选课辅助扩展，支持按学分多选筛选，并可设定间隔一键加载当前查询的全部课程。",
+    repo: "YidanPan/zju-credit-filter",
+    category: "study",
+    tags: ["选课", "学分筛选", "浏览器扩展"],
+    links: {
+      download: "https://github.com/YidanPan/zju-credit-filter/releases/latest",
+    },
+  },
+  {
+    slug: "dsh-elang-reading",
+    name: "慧学外语阅读练习助手",
+    description:
+      "DeepSeek Harness 的慧学外语阅读练习插件，可列篇目、读原文答题并回读确认提交结果。",
+    repo: "Alterlyc/dsh-elang-reading",
+    category: "study",
+    tags: ["慧学外语", "DeepSeek Harness", "插件", "自动化"],
+  },
+  {
+    slug: "elang-auto",
+    name: "慧学外语自动答题脚本",
+    description:
+      "适配慧学外语文章答题页的油猴脚本，自动填入答案并提交，可用于刷「书海遨游」阅读题。",
+    repo: "ejigerim763-bot/elang-auto",
+    category: "study",
+    tags: ["慧学外语", "油猴", "自动刷题"],
+  },
+  {
+    slug: "zju-isee-course-ymshao",
+    name: "ZJU-ISEE-Course-ymShao",
+    description:
+      "浙江大学信息工程专业的本科课程资料库，覆盖作业、实验报告、实验代码与期末复习资料。",
+    repo: "PannyMin/ZJU-ISEE-Course-ymShao",
+    category: "study",
+    tags: ["信电", "课程资料", "实验报告", "复习"],
+  },
+  {
+    slug: "open-practice",
+    name: "Open Practice",
+    description:
+      "把 Word 试卷和词表变成可反复练习的离线刷题室，支持整卷、专题练习、即时解析与本地进度。",
+    repo: "ydsgFlash/open-practice",
+    category: "study",
+    tags: ["刷题", "考试", "离线", "学习"],
+    links: {
+      download: "https://github.com/ydsgFlash/open-practice/releases/latest",
+    },
+  },
+  {
+    slug: "english-quiz-review",
+    name: "英语 Quiz 划重点",
+    description:
+      "为英语 Quiz 复习做的静态网页，提供抽卡背词、文章精读和题型训练，手机电脑都能离线使用。",
+    repo: "ejigerim763-bot/english-review",
+    category: "study",
+    tags: ["英语", "Quiz", "复习", "网页"],
+    links: {
+      website: "https://ejigerim763-bot.github.io/english-review/",
+    },
+  },
+  {
+    slug: "hangzhou-iphone-location",
+    name: "杭州市内虚拟定位",
+    description:
+      "在杭州地图上选点并通过 USB 给 iPhone 模拟定位的小工具，另有 Android 版并支持导出 GPX。",
+    repo: "zju-zh-dsh/hangzhou-iphone-location",
+    category: "life",
+    tags: ["虚拟定位", "杭州", "iOS", "Android"],
+    links: {
+      download: "https://github.com/zju-zh-dsh/hangzhou-iphone-location/releases/latest",
+    },
+  },
+  {
+    slug: "elysiabuddy",
+    name: "爱莉的信箱",
+    description:
+      "爱莉希雅同人的 Windows 桌面宠物，可以聊天、看屏陪伴、本地语音，并支持接入多种 AI 模型。",
+    repo: "Sun-Elysiachlorotica/ElysiaBuddy",
+    category: "life",
+    tags: ["桌宠", "Windows", "AI", "二次元"],
+    links: {
+      download: "https://github.com/Sun-Elysiachlorotica/ElysiaBuddy/releases/latest",
+    },
+  },
+  {
+    slug: "yuhu-charger",
+    name: "玉湖充电小助手",
+    description:
+      "浙江大学紫金港玉湖车棚的充电桩查询小助手，按真实车位布局显示 96 个充电口的空闲与进度。",
+    repo: "shizaishiwo323/yuhu-charger",
+    category: "life",
+    tags: ["充电桩", "校园服务", "实时查询"],
+    links: {
+      website: "https://charge.shizaishiwo.com",
+    },
+  },
+  {
+    slug: "ride-zijingang",
+    name: "骑过紫金港",
+    description:
+      "用 TypeScript 与 Three.js 重建浙大紫金港校区的 3D 骑行游戏，可自由选路、拍照与切换天色。",
+    repo: "dingangui/zju-game-source",
+    category: "life",
+    tags: ["校园", "游戏", "骑行", "Three.js"],
+    links: {
+      website: "https://ridezju.site/",
+    },
+  },
+  {
+    slug: "html-in-ppt",
+    name: "html-in-PPT",
+    description:
+      "把交互式 HTML 演示稿导出成 PPTX 的编辑器，支持保真排版与可单独编辑文本框、图表等的混合模式。",
+    repo: "Silhouette-my/html-in-PPT",
+    category: "work",
+    tags: ["PPT", "HTML", "幻灯片", "编辑器"],
+    links: {
+      download: "https://github.com/Silhouette-my/html-in-PPT/releases/latest",
+    },
+  },
+  {
+    slug: "agydex",
+    name: "AgyDex",
+    description:
+      "让 Google Antigravity 与本地 Codex 协同工作的轻量插件，可切换五档分工并查看双端额度与用量。",
+    repo: "ShallowSeek-R1/AgyDex",
+    category: "work",
+    tags: ["AI 编程", "多模型", "插件"],
+  },
+  {
+    slug: "zju-autologin-go",
+    name: "ZJU Autologin Go",
+    description:
+      "用 Go 重写的浙大校园网网页认证保活工具，适合 OpenWrt 等低内存设备定时检测并重新登录。",
+    repo: "zjjncsn/zju-autologin-go",
+    category: "life",
+    tags: ["校园网", "自动登录", "Go", "OpenWrt"],
+  },
+  {
+    slug: "promptprint",
+    name: "Promptprint",
+    description: "把本地 AI 对话记录整理成词云、活跃日历与年度回顾的小工具，数据只在本机处理。",
+    repo: "Elliottt001/promptprint",
+    category: "work",
+    tags: ["AI", "词云", "本地优先", "统计"],
+  },
+  {
+    slug: "paper2zotero-skill",
+    name: "paper2zotero-skill",
+    description:
+      "用 DOI 或 arXiv 号把论文下载并归档进 Zotero 的 DeepSeek Harness Skill，校园网或 aTrust 都可用。",
+    repo: "shadyc999/paper2zotero-skill",
+    category: "research",
+    tags: ["Zotero", "论文", "DeepSeek Harness", "Skill"],
+  },
+  {
+    slug: "pocaremote",
+    name: "PocaRemote",
+    description:
+      "可自部署的 P2P/LAN 远程串流方案，用 Android 控制 Windows，支持键鼠直通、高码率、HDR 与多屏。",
+    repo: "PaomianPomix/PocaRemote",
+    category: "work",
+    tags: ["远程桌面", "串流", "Android", "P2P"],
+  },
+  {
+    slug: "zju-dorm-ipv6-tunnel",
+    name: "ZJU Dorm IPv6 Tunnel",
+    description:
+      "把科创中心工位的千兆原生 IPv6 经 GRE 隧道引回水博宿舍的自动化方案，支持 AI 一键部署。",
+    repo: "Jiao77/zju-dorm-ipv6-tunnel",
+    category: "life",
+    tags: ["IPv6", "校园网", "OpenWrt", "隧道"],
+  },
+  {
+    slug: "zhigeng",
+    name: "知更",
+    description:
+      "浙大校园 AI 助手，可同步学在浙大与教务的作业和考试安排，生成智云课堂笔记并通过微信提醒。",
+    category: "study",
+    tags: ["AI 助手", "校园服务", "微信", "智云课堂"],
+    links: {
+      website: "https://zhigengai.cn/",
+    },
+  },
+  {
+    slug: "24-blades",
+    name: "廿四刃",
+    description: "以二十四节气和七十二候为角色的水墨风 2D 格斗网页游戏，支持单机闯关与多人对战。",
+    category: "life",
+    tags: ["游戏", "二十四节气", "网页游戏"],
+    links: {
+      website: "https://fight.huaixi.top/",
+    },
+  },
+  {
+    slug: "naranja-spanish",
+    name: "橙子西语 Naranja",
+    description: "面向西班牙语期末考试的背单词网站，含 408 个词条与记忆卡、拼写、语境填空等练习。",
+    category: "study",
+    tags: ["西班牙语", "背单词", "网页"],
+    links: {
+      website: "https://naranja-ii-v3-ze76fe.v2.appdeploy.ai/",
+    },
+  },
+  {
+    slug: "urank",
+    name: "urank",
+    description:
+      "由真实用户对 AI 模型与产品打分的口碑站，按编程、推理、写作、速度、性价比等维度评价。",
+    category: "work",
+    tags: ["AI", "评测", "社区"],
+    links: {
+      website: "https://urank.cn",
+    },
+  },
+  {
+    slug: "98-qingdu",
+    name: "98 清读",
+    description:
+      "CC98 的 Edge 扩展，能把长帖的多页回复合并阅读，并支持短回复折叠、跨页只看楼主与阅读进度。",
+    category: "life",
+    tags: ["CC98", "浏览器扩展", "阅读"],
+    links: {
+      website: "https://microsoftedge.microsoft.com/addons/detail/cnaigeipfoicclbhanpacdmfkhkonihm",
+    },
+  },
+  {
+    slug: "chocolate-lecture-helper",
+    name: "巧克力",
+    description:
+      "浙大智云课堂的 Windows 盯课搭子，实时监听字幕中的点名与签到关键词，并联动多通道提醒。",
+    category: "study",
+    tags: ["智云课堂", "提醒", "Windows", "开源"],
+    links: {
+      website: "https://gitee.com/shuaiZi-X/Chocolate",
+    },
+  },
 ] as const satisfies readonly Project[];
