@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T21:59:42.799Z",
+  "generatedAt": "2026-12-31T21:50:55.295Z",
   "source": "deep-audit",
   "repositories": {
     "0x000005/better-zdbk": {
-      "analyzedAt": "2026-12-30T21:55:18.833Z",
+      "analyzedAt": "2026-12-31T21:46:34.716Z",
       "commitAt": "2026-09-15T03:10:52Z",
       "branch": "main",
       "language": "JavaScript",
@@ -35,7 +35,7 @@
       }
     },
     "2044145178/learning_in_zju_script": {
-      "analyzedAt": "2026-12-30T21:55:20.060Z",
+      "analyzedAt": "2026-12-31T21:46:36.098Z",
       "commitAt": "2024-09-25T03:57:25Z",
       "branch": "master",
       "language": "JavaScript",
@@ -66,7 +66,7 @@
       }
     },
     "5dbwat4/login-zju": {
-      "analyzedAt": "2026-12-30T21:55:20.778Z",
+      "analyzedAt": "2026-12-31T21:46:36.904Z",
       "commitAt": "2026-10-07T11:07:16Z",
       "branch": "main",
       "language": "TypeScript",
@@ -104,7 +104,7 @@
       }
     },
     "5dbwat4/zju-live-better": {
-      "analyzedAt": "2026-12-30T21:55:22.175Z",
+      "analyzedAt": "2026-12-31T21:46:38.239Z",
       "commitAt": "2026-10-28T14:56:42Z",
       "branch": "main",
       "language": "JavaScript",
@@ -142,7 +142,7 @@
       }
     },
     "5dbwat4/zjuphylab.ics": {
-      "analyzedAt": "2026-12-30T21:55:33.112Z",
+      "analyzedAt": "2026-12-31T21:46:44.879Z",
       "commitAt": "2025-02-24T13:39:02Z",
       "branch": "main",
       "language": "TypeScript",
@@ -180,7 +180,7 @@
       }
     },
     "8eoyw/zju-learning-cli": {
-      "analyzedAt": "2026-12-30T21:55:35.620Z",
+      "analyzedAt": "2026-12-31T21:46:47.733Z",
       "commitAt": "2026-12-28T04:52:01Z",
       "branch": "main",
       "language": "Python",
@@ -211,7 +211,7 @@
       }
     },
     "accclarkson177-svg/aifork": {
-      "analyzedAt": "2026-12-30T21:55:36.459Z",
+      "analyzedAt": "2026-12-31T21:46:48.577Z",
       "commitAt": "2026-12-16T03:27:09Z",
       "branch": "main",
       "language": "TypeScript",
@@ -249,7 +249,7 @@
       }
     },
     "adsr1042/cardscope": {
-      "analyzedAt": "2026-12-30T21:55:38.875Z",
+      "analyzedAt": "2026-12-31T21:46:50.849Z",
       "commitAt": "2026-09-20T17:02:00Z",
       "branch": "main",
       "language": "Go",
@@ -285,7 +285,7 @@
       }
     },
     "adsr1042/lazuli": {
-      "analyzedAt": "2026-12-30T21:55:46.419Z",
+      "analyzedAt": "2026-12-31T21:46:59.936Z",
       "commitAt": "2025-06-20T07:58:39Z",
       "branch": "master",
       "language": "JavaScript",
@@ -316,7 +316,7 @@
       }
     },
     "adsr1042/zju_vocabboost": {
-      "analyzedAt": "2026-12-30T21:55:47.756Z",
+      "analyzedAt": "2026-12-31T21:47:01.392Z",
       "commitAt": "2023-09-15T10:25:11Z",
       "branch": "main",
       "language": "JavaScript",
@@ -347,7 +347,7 @@
       }
     },
     "alterlyc/dsh-elang-reading": {
-      "analyzedAt": "2026-12-30T21:55:49.364Z",
+      "analyzedAt": "2026-12-31T21:47:03.352Z",
       "commitAt": "2026-12-20T08:25:07Z",
       "branch": "main",
       "language": "JavaScript",
@@ -378,7 +378,7 @@
       }
     },
     "alwaysbyx/zju-ee": {
-      "analyzedAt": "2026-12-30T21:56:03.572Z",
+      "analyzedAt": "2026-12-31T21:47:23.433Z",
       "commitAt": "2020-11-07T06:28:03Z",
       "branch": "main",
       "language": null,
@@ -407,7 +407,7 @@
       }
     },
     "anchorite-no/cc98-autosign-fast": {
-      "analyzedAt": "2026-12-30T21:56:05.013Z",
+      "analyzedAt": "2026-12-31T21:47:24.824Z",
       "commitAt": "2026-05-25T07:26:21Z",
       "branch": "main",
       "language": "Go",
@@ -418,7 +418,7 @@
       "metrics": null
     },
     "anchorite-no/dsh-zju-assistant": {
-      "analyzedAt": "2026-12-30T21:56:05.013Z",
+      "analyzedAt": "2026-12-31T21:47:24.825Z",
       "commitAt": "2026-12-28T07:42:38Z",
       "branch": "main",
       "language": "TypeScript",
@@ -449,14 +449,14 @@
         "secrets": null,
         "vulnerabilities": {
           "critical": 0,
-          "high": 29,
+          "high": 31,
           "medium": 22,
           "low": 4
         }
       }
     },
     "aoikjuice/zju-academic": {
-      "analyzedAt": "2026-12-30T21:56:10.608Z",
+      "analyzedAt": "2026-12-31T21:47:31.816Z",
       "commitAt": "2026-06-29T14:37:36Z",
       "branch": "main",
       "language": "Python",
@@ -494,7 +494,7 @@
       }
     },
     "auspiow/zhiyun-extension": {
-      "analyzedAt": "2026-12-30T21:56:14.329Z",
+      "analyzedAt": "2026-12-31T21:47:35.613Z",
       "commitAt": "2025-11-27T04:05:05Z",
       "branch": "master",
       "language": "JavaScript",
@@ -505,7 +505,7 @@
       "metrics": null
     },
     "auspiow/zynotes": {
-      "analyzedAt": "2026-12-30T21:56:14.330Z",
+      "analyzedAt": "2026-12-31T21:47:35.614Z",
       "commitAt": "2025-11-27T04:05:05Z",
       "branch": "master",
       "language": "JavaScript",
@@ -516,7 +516,7 @@
       "metrics": null
     },
     "ayin-ay/self-evolving-skills": {
-      "analyzedAt": "2026-12-30T21:56:14.358Z",
+      "analyzedAt": "2026-12-31T21:47:35.615Z",
       "commitAt": "2026-08-31T00:38:26Z",
       "branch": "main",
       "language": "Python",
@@ -547,7 +547,7 @@
       }
     },
     "beringz/cc98_filter": {
-      "analyzedAt": "2026-12-30T21:56:15.209Z",
+      "analyzedAt": "2026-12-31T21:47:36.369Z",
       "commitAt": "2026-09-06T02:05:54Z",
       "branch": "main",
       "language": "JavaScript",
@@ -578,7 +578,7 @@
       }
     },
     "beringz/web-ai-assistant": {
-      "analyzedAt": "2026-12-30T21:56:16.282Z",
+      "analyzedAt": "2026-12-31T21:47:37.586Z",
       "commitAt": "2026-08-14T09:02:16Z",
       "branch": "main",
       "language": "TypeScript",
@@ -589,7 +589,7 @@
       "metrics": null
     },
     "birchtree2/zju-grad-course-helper": {
-      "analyzedAt": "2026-12-30T21:55:30.130Z",
+      "analyzedAt": "2026-12-31T21:46:30.674Z",
       "commitAt": "2026-09-15T03:01:41Z",
       "branch": "main",
       "language": "JavaScript",
@@ -620,7 +620,7 @@
       }
     },
     "blackhorseq/lightgcn-paddle": {
-      "analyzedAt": "2026-12-30T21:55:31.530Z",
+      "analyzedAt": "2026-12-31T21:46:31.928Z",
       "commitAt": "2021-05-16T02:09:09Z",
       "branch": "main",
       "language": "Python",
@@ -651,7 +651,7 @@
       }
     },
     "blackhorseq/ngcf-paddle2": {
-      "analyzedAt": "2026-12-30T21:55:38.118Z",
+      "analyzedAt": "2026-12-31T21:46:38.371Z",
       "commitAt": "2021-05-16T02:17:47Z",
       "branch": "main",
       "language": "Python",
@@ -682,7 +682,7 @@
       }
     },
     "bms-2021/minisql": {
-      "analyzedAt": "2026-12-30T21:55:44.243Z",
+      "analyzedAt": "2026-12-31T21:46:44.390Z",
       "commitAt": "2022-06-05T13:37:15Z",
       "branch": "main",
       "language": "C++",
@@ -693,7 +693,7 @@
       "metrics": null
     },
     "catqaq/chatpixiu": {
-      "analyzedAt": "2026-12-30T21:55:44.243Z",
+      "analyzedAt": "2026-12-31T21:46:44.391Z",
       "commitAt": "2024-12-10T16:16:40Z",
       "branch": "main",
       "language": null,
@@ -722,7 +722,7 @@
       }
     },
     "catqaq/opentextclassification": {
-      "analyzedAt": "2026-12-30T21:55:45.780Z",
+      "analyzedAt": "2026-12-31T21:46:45.925Z",
       "commitAt": "2023-04-14T10:20:22Z",
       "branch": "master",
       "language": "Python",
@@ -753,7 +753,7 @@
       }
     },
     "cazorp138/orangeassistant-for-windows": {
-      "analyzedAt": "2026-12-30T21:55:46.601Z",
+      "analyzedAt": "2026-12-31T21:46:46.773Z",
       "commitAt": "2026-10-26T08:45:15Z",
       "branch": "main",
       "language": "JavaScript",
@@ -784,7 +784,7 @@
       }
     },
     "cedar17/cc98-img-upload": {
-      "analyzedAt": "2026-12-30T21:55:48.305Z",
+      "analyzedAt": "2026-12-31T21:46:48.652Z",
       "commitAt": "2026-10-30T03:14:38Z",
       "branch": "master",
       "language": "Python",
@@ -815,7 +815,7 @@
       }
     },
     "cedar17/zju-connect-android": {
-      "analyzedAt": "2026-12-30T21:55:49.097Z",
+      "analyzedAt": "2026-12-31T21:46:49.421Z",
       "commitAt": "2026-11-27T03:11:22Z",
       "branch": "master",
       "language": "Kotlin",
@@ -851,7 +851,7 @@
       }
     },
     "celechron/celechron": {
-      "analyzedAt": "2026-12-30T21:55:52.630Z",
+      "analyzedAt": "2026-12-31T21:46:53.179Z",
       "commitAt": "2026-09-20T11:52:17Z",
       "branch": "main",
       "language": "Dart",
@@ -880,7 +880,7 @@
       }
     },
     "colamentos2023/zju_innercurly_tool2": {
-      "analyzedAt": "2026-12-30T21:55:54.448Z",
+      "analyzedAt": "2026-12-31T21:46:55.248Z",
       "commitAt": "2026-01-30T07:00:38Z",
       "branch": "main",
       "language": "Python",
@@ -911,7 +911,7 @@
       }
     },
     "congutsun/animemaster_pro_mobile": {
-      "analyzedAt": "2026-12-30T21:55:55.273Z",
+      "analyzedAt": "2026-12-31T21:46:56.073Z",
       "commitAt": "2026-04-10T14:37:25Z",
       "branch": "main",
       "language": "Dart",
@@ -940,7 +940,7 @@
       }
     },
     "coran-tech/cc98-reborn": {
-      "analyzedAt": "2026-12-30T21:55:56.547Z",
+      "analyzedAt": "2026-12-31T21:46:57.304Z",
       "commitAt": "2026-12-26T10:59:46Z",
       "branch": "main",
       "language": "JavaScript",
@@ -971,14 +971,14 @@
         "secrets": null,
         "vulnerabilities": {
           "critical": 9,
-          "high": 50,
-          "medium": 69,
+          "high": 52,
+          "medium": 72,
           "low": 17
         }
       }
     },
     "couesf/marp-theme-zju": {
-      "analyzedAt": "2026-12-30T21:56:13.231Z",
+      "analyzedAt": "2026-12-31T21:47:13.926Z",
       "commitAt": "2024-01-13T15:16:32Z",
       "branch": "main",
       "language": "CSS",
@@ -1007,7 +1007,7 @@
       }
     },
     "cpbianma/zju-yjsy-course-grabber": {
-      "analyzedAt": "2026-12-30T21:56:14.148Z",
+      "analyzedAt": "2026-12-31T21:47:14.699Z",
       "commitAt": "2026-09-13T13:58:21Z",
       "branch": "main",
       "language": "JavaScript",
@@ -1038,7 +1038,7 @@
       }
     },
     "crazyspotteddove/fiz": {
-      "analyzedAt": "2026-12-30T21:56:15.021Z",
+      "analyzedAt": "2026-12-31T21:47:15.615Z",
       "commitAt": "2025-11-11T08:27:31Z",
       "branch": "dev",
       "language": "Rust",
@@ -1069,12 +1069,12 @@
           "critical": 3,
           "high": 40,
           "medium": 129,
-          "low": 22
+          "low": 23
         }
       }
     },
     "cyhkbl/hack_xzzd": {
-      "analyzedAt": "2026-12-30T21:56:17.822Z",
+      "analyzedAt": "2026-12-31T21:47:18.195Z",
       "commitAt": "2026-03-11T13:49:19Z",
       "branch": "main",
       "language": "JavaScript",
@@ -1105,7 +1105,7 @@
       }
     },
     "daydreammer123/zju-network-auto-reconnect": {
-      "analyzedAt": "2026-12-30T21:56:18.643Z",
+      "analyzedAt": "2026-12-31T21:47:18.990Z",
       "commitAt": "2026-10-28T02:38:30Z",
       "branch": "main",
       "language": "Python",
@@ -1136,7 +1136,7 @@
       }
     },
     "derren-brown/ieee-latex-copier": {
-      "analyzedAt": "2026-12-30T21:56:19.428Z",
+      "analyzedAt": "2026-12-31T21:47:19.862Z",
       "commitAt": "2026-04-19T05:04:26Z",
       "branch": "main",
       "language": "JavaScript",
@@ -1167,7 +1167,7 @@
       }
     },
     "deturium/zjuxk": {
-      "analyzedAt": "2026-12-30T21:56:20.321Z",
+      "analyzedAt": "2026-12-31T21:47:20.776Z",
       "commitAt": "2018-02-10T11:46:33Z",
       "branch": "master",
       "language": "JavaScript",
@@ -1198,7 +1198,7 @@
       }
     },
     "dimlitter/zju-dailyhealth-autocheck": {
-      "analyzedAt": "2026-12-30T21:55:52.816Z",
+      "analyzedAt": "2026-12-31T21:46:19.610Z",
       "commitAt": "2022-09-13T03:10:41Z",
       "branch": "main",
       "language": "Python",
@@ -1229,7 +1229,7 @@
       }
     },
     "dingangui/zju-game-source": {
-      "analyzedAt": "2026-12-30T21:55:53.760Z",
+      "analyzedAt": "2026-12-31T21:46:20.422Z",
       "commitAt": "2026-12-28T07:35:59Z",
       "branch": "main",
       "language": "TypeScript",
@@ -1260,7 +1260,7 @@
       }
     },
     "dreaming-zh/segmentation-based-silicon-solar-panel-defect-detection": {
-      "analyzedAt": "2026-12-30T21:56:06.081Z",
+      "analyzedAt": "2026-12-31T21:46:27.602Z",
       "commitAt": "2023-04-08T13:04:36Z",
       "branch": "main",
       "language": "Python",
@@ -1291,7 +1291,7 @@
       }
     },
     "dreamland-yu/machine_vision": {
-      "analyzedAt": "2026-12-30T21:56:07.510Z",
+      "analyzedAt": "2026-12-31T21:46:28.662Z",
       "commitAt": "2026-11-10T11:40:51Z",
       "branch": "main",
       "language": null,
@@ -1320,7 +1320,7 @@
       }
     },
     "dremig/arknights": {
-      "analyzedAt": "2026-12-30T21:56:10.198Z",
+      "analyzedAt": "2026-12-31T21:46:31.117Z",
       "commitAt": "2026-11-12T15:09:55Z",
       "branch": "main",
       "language": "Python",
@@ -1358,7 +1358,7 @@
       }
     },
     "ejigerim763-bot/elang-auto": {
-      "analyzedAt": "2026-12-30T21:56:16.385Z",
+      "analyzedAt": "2026-12-31T21:46:36.183Z",
       "commitAt": "2026-12-21T13:04:59Z",
       "branch": "main",
       "language": "JavaScript",
@@ -1389,7 +1389,7 @@
       }
     },
     "ejigerim763-bot/english-review": {
-      "analyzedAt": "2026-12-30T21:56:17.405Z",
+      "analyzedAt": "2026-12-31T21:46:37.016Z",
       "commitAt": "2026-12-15T11:20:22Z",
       "branch": "main",
       "language": "JavaScript",
@@ -1420,7 +1420,7 @@
       }
     },
     "elliottt001/promptprint": {
-      "analyzedAt": "2026-12-30T21:56:19.468Z",
+      "analyzedAt": "2026-12-31T21:46:38.553Z",
       "commitAt": "2026-11-27T09:00:21Z",
       "branch": "main",
       "language": "Python",
@@ -1451,7 +1451,7 @@
       }
     },
     "elyyyyyyyyxer/elychron": {
-      "analyzedAt": "2026-12-30T21:56:20.887Z",
+      "analyzedAt": "2026-12-31T21:46:39.723Z",
       "commitAt": "2026-10-12T14:32:38Z",
       "branch": "main",
       "language": "Dart",
@@ -1480,7 +1480,7 @@
       }
     },
     "ethanpixar/zju-typst-tplt": {
-      "analyzedAt": "2026-12-30T21:56:24.763Z",
+      "analyzedAt": "2026-12-31T21:46:42.253Z",
       "commitAt": "2025-11-02T15:08:47Z",
       "branch": "master",
       "language": "Typst",
@@ -1509,7 +1509,7 @@
       }
     },
     "evesunmaple/openzju": {
-      "analyzedAt": "2026-12-30T21:56:26.679Z",
+      "analyzedAt": "2026-12-31T21:46:43.964Z",
       "commitAt": "2026-12-29T00:36:33Z",
       "branch": "main",
       "language": "TypeScript",
@@ -1533,8 +1533,8 @@
         "averageComplexity": 2.54,
         "maxComplexity": 29,
         "highComplexityFunctions": 4,
-        "duplicationPercentage": 56.91,
-        "duplicatedBlocks": 1276,
+        "duplicationPercentage": 56.8,
+        "duplicatedBlocks": 1275,
         "lintErrors": 0,
         "lintWarnings": 2,
         "secrets": null,
@@ -1547,7 +1547,7 @@
       }
     },
     "f1yingwhite/auto-course.zju": {
-      "analyzedAt": "2026-12-30T21:56:29.493Z",
+      "analyzedAt": "2026-12-31T21:46:46.044Z",
       "commitAt": "2026-03-12T02:25:04Z",
       "branch": "main",
       "language": "Python",
@@ -1585,7 +1585,7 @@
       }
     },
     "fanbb2333/nvidb": {
-      "analyzedAt": "2026-12-30T21:56:31.066Z",
+      "analyzedAt": "2026-12-31T21:46:47.386Z",
       "commitAt": "2026-12-10T05:28:35Z",
       "branch": "main",
       "language": "Python",
@@ -1616,7 +1616,7 @@
       }
     },
     "feynman724/holograph": {
-      "analyzedAt": "2026-12-30T21:56:33.438Z",
+      "analyzedAt": "2026-12-31T21:46:48.919Z",
       "commitAt": "2026-12-07T06:35:23Z",
       "branch": "main",
       "language": "Python",
@@ -1647,7 +1647,7 @@
       }
     },
     "fish-zjuer/anchor-explain": {
-      "analyzedAt": "2026-12-30T21:56:35.417Z",
+      "analyzedAt": "2026-12-31T21:46:50.349Z",
       "commitAt": "2026-10-06T06:58:11Z",
       "branch": "master",
       "language": "JavaScript",
@@ -1685,7 +1685,7 @@
       }
     },
     "fishscp/deepseek-harness-plugins": {
-      "analyzedAt": "2026-12-30T21:56:52.147Z",
+      "analyzedAt": "2026-12-31T21:47:00.076Z",
       "commitAt": "2026-08-16T19:38:57Z",
       "branch": "main",
       "language": "JavaScript",
@@ -1716,7 +1716,7 @@
       }
     },
     "flaviohor/pcelechron": {
-      "analyzedAt": "2026-12-30T21:56:53.477Z",
+      "analyzedAt": "2026-12-31T21:47:01.155Z",
       "commitAt": "2026-09-18T11:41:48Z",
       "branch": "main",
       "language": "Dart",
@@ -1745,7 +1745,7 @@
       }
     },
     "flypancake/zju-english-android": {
-      "analyzedAt": "2026-12-30T21:56:56.754Z",
+      "analyzedAt": "2026-12-31T21:47:03.724Z",
       "commitAt": "2026-10-08T15:15:26Z",
       "branch": "main",
       "language": "JavaScript",
@@ -1776,7 +1776,7 @@
       }
     },
     "foreverhyx/zju_beamer_template": {
-      "analyzedAt": "2026-12-30T21:56:58.057Z",
+      "analyzedAt": "2026-12-31T21:47:04.666Z",
       "commitAt": "2026-09-21T17:12:39Z",
       "branch": "main",
       "language": "TeX",
@@ -1805,7 +1805,7 @@
       }
     },
     "geyadawang-boop/humanize-writing": {
-      "analyzedAt": "2026-12-30T21:57:01.635Z",
+      "analyzedAt": "2026-12-31T21:47:08.004Z",
       "commitAt": "2026-12-26T10:59:31Z",
       "branch": "master",
       "language": "Python",
@@ -1836,7 +1836,7 @@
       }
     },
     "ginsenvey/cc98-desktop": {
-      "analyzedAt": "2026-12-30T21:55:25.652Z",
+      "analyzedAt": "2026-12-31T21:46:22.726Z",
       "commitAt": "2026-11-13T04:29:09Z",
       "branch": "Lab",
       "language": "C#",
@@ -1865,7 +1865,7 @@
       }
     },
     "grapesea/csdiy_auto_resources_downloader": {
-      "analyzedAt": "2026-12-30T21:55:28.737Z",
+      "analyzedAt": "2026-12-31T21:46:25.610Z",
       "commitAt": "2026-09-28T11:31:10Z",
       "branch": "master",
       "language": "JavaScript",
@@ -1896,7 +1896,7 @@
       }
     },
     "guaysu/marp-theme-zju-enhanced": {
-      "analyzedAt": "2026-12-30T21:55:29.969Z",
+      "analyzedAt": "2026-12-31T21:46:26.778Z",
       "commitAt": "2026-04-10T14:10:00Z",
       "branch": "main",
       "language": "CSS",
@@ -1925,7 +1925,7 @@
       }
     },
     "gvrzizo/lazy-tui": {
-      "analyzedAt": "2026-12-30T21:55:30.816Z",
+      "analyzedAt": "2026-12-31T21:46:27.495Z",
       "commitAt": "2026-01-17T12:41:45Z",
       "branch": "main",
       "language": "C++",
@@ -1956,7 +1956,7 @@
       }
     },
     "gvvg5272-code/cc98-material-search": {
-      "analyzedAt": "2026-12-30T21:55:31.733Z",
+      "analyzedAt": "2026-12-31T21:46:28.398Z",
       "commitAt": "2026-11-02T11:35:23Z",
       "branch": "main",
       "language": "JavaScript",
@@ -1987,7 +1987,7 @@
       }
     },
     "habai182/paperforge-android": {
-      "analyzedAt": "2026-12-30T21:55:32.690Z",
+      "analyzedAt": "2026-12-31T21:46:29.308Z",
       "commitAt": "2026-12-04T13:36:22Z",
       "branch": "main",
       "language": "Kotlin",
@@ -2023,7 +2023,7 @@
       }
     },
     "haoka1/zju-offer": {
-      "analyzedAt": "2026-12-30T21:55:43.284Z",
+      "analyzedAt": "2026-12-31T21:46:41.757Z",
       "commitAt": "2026-09-08T03:35:18Z",
       "branch": "main",
       "language": "JavaScript",
@@ -2054,7 +2054,7 @@
       }
     },
     "harry-linner/campusos": {
-      "analyzedAt": "2026-12-30T21:55:45.161Z",
+      "analyzedAt": "2026-12-31T21:46:43.305Z",
       "commitAt": "2026-10-12T02:45:22Z",
       "branch": "main",
       "language": "TypeScript",
@@ -2085,14 +2085,14 @@
         "secrets": null,
         "vulnerabilities": {
           "critical": 5,
-          "high": 82,
+          "high": 84,
           "medium": 69,
-          "low": 14
+          "low": 15
         }
       }
     },
     "he-he-he-he-he-he/agent-bus": {
-      "analyzedAt": "2026-12-30T21:55:51.439Z",
+      "analyzedAt": "2026-12-31T21:46:49.212Z",
       "commitAt": "2026-11-14T06:44:24Z",
       "branch": "main",
       "language": "Python",
@@ -2123,7 +2123,7 @@
       }
     },
     "he-he-he-he-he-he/archive-gpt-reading-assistant": {
-      "analyzedAt": "2026-12-30T21:55:52.726Z",
+      "analyzedAt": "2026-12-31T21:46:50.141Z",
       "commitAt": "2026-10-18T09:08:28Z",
       "branch": "main",
       "language": "JavaScript",
@@ -2161,7 +2161,7 @@
       }
     },
     "he-he-he-he-he-he/yingqiao-store": {
-      "analyzedAt": "2026-12-30T21:55:59.780Z",
+      "analyzedAt": "2026-12-31T21:46:58.257Z",
       "commitAt": "2026-10-21T03:10:03Z",
       "branch": "developer-presence-0312",
       "language": "C++",
@@ -2199,7 +2199,7 @@
       }
     },
     "he-he-he-he-he-he/zhiyunassistant": {
-      "analyzedAt": "2026-12-30T21:56:09.192Z",
+      "analyzedAt": "2026-12-31T21:47:09.075Z",
       "commitAt": "2026-11-06T10:05:07Z",
       "branch": "main",
       "language": "TypeScript",
@@ -2230,14 +2230,14 @@
         "secrets": null,
         "vulnerabilities": {
           "critical": 1,
-          "high": 34,
+          "high": 38,
           "medium": 18,
           "low": 4
         }
       }
     },
     "hggshiwo/beamerthemeformal": {
-      "analyzedAt": "2026-12-30T21:56:35.215Z",
+      "analyzedAt": "2026-12-31T21:47:32.750Z",
       "commitAt": "2022-06-01T12:13:06Z",
       "branch": "main",
       "language": "TeX",
@@ -2266,7 +2266,7 @@
       }
     },
     "husk-huz/arxivday": {
-      "analyzedAt": "2026-12-30T21:56:36.563Z",
+      "analyzedAt": "2026-12-31T21:47:33.562Z",
       "commitAt": "2025-01-13T08:44:42Z",
       "branch": "main",
       "language": "Python",
@@ -2304,7 +2304,7 @@
       }
     },
     "hy-hue113/ppt-effects": {
-      "analyzedAt": "2026-12-30T21:56:42.455Z",
+      "analyzedAt": "2026-12-31T21:47:38.103Z",
       "commitAt": "2026-11-27T14:20:22Z",
       "branch": "main",
       "language": "Python",
@@ -2335,7 +2335,7 @@
       }
     },
     "hzlgames/zju-autosign": {
-      "analyzedAt": "2026-12-30T21:56:45.247Z",
+      "analyzedAt": "2026-12-31T21:47:39.413Z",
       "commitAt": "2025-12-24T03:53:57Z",
       "branch": "main",
       "language": "HTML",
@@ -2364,7 +2364,7 @@
       }
     },
     "interest2/anti-addiction": {
-      "analyzedAt": "2026-12-30T21:56:46.656Z",
+      "analyzedAt": "2026-12-31T21:47:40.353Z",
       "commitAt": "2026-12-27T13:55:28Z",
       "branch": "master",
       "language": "Java",
@@ -2393,7 +2393,7 @@
       }
     },
     "inuebisu/bubble-zju": {
-      "analyzedAt": "2026-12-30T21:56:48.119Z",
+      "analyzedAt": "2026-12-31T21:47:41.947Z",
       "commitAt": "2025-09-08T13:56:56Z",
       "branch": "main",
       "language": "Typst",
@@ -2422,7 +2422,7 @@
       }
     },
     "inuebisu/slidetemplate": {
-      "analyzedAt": "2026-12-30T21:56:48.984Z",
+      "analyzedAt": "2026-12-31T21:47:42.644Z",
       "commitAt": "2026-07-07T14:43:44Z",
       "branch": "main",
       "language": "CSS",
@@ -2451,7 +2451,7 @@
       }
     },
     "ishikura-a/quicker": {
-      "analyzedAt": "2026-12-30T21:56:52.566Z",
+      "analyzedAt": "2026-12-31T21:47:46.024Z",
       "commitAt": "2023-04-20T02:56:03Z",
       "branch": "master",
       "language": "Python",
@@ -2489,7 +2489,7 @@
       }
     },
     "isshikihugh/expoven": {
-      "analyzedAt": "2026-12-30T21:55:33.617Z",
+      "analyzedAt": "2026-12-31T21:46:07.725Z",
       "commitAt": "2026-02-16T02:33:54Z",
       "branch": "main",
       "language": "Python",
@@ -2520,7 +2520,7 @@
       }
     },
     "isshikihugh/zju-cs-asio": {
-      "analyzedAt": "2026-12-30T21:55:34.579Z",
+      "analyzedAt": "2026-12-31T21:46:08.616Z",
       "commitAt": "2026-10-04T20:14:42Z",
       "branch": "main",
       "language": "Python",
@@ -2551,7 +2551,7 @@
       }
     },
     "jc371115833-cmd/qiushi-city": {
-      "analyzedAt": "2026-12-30T21:55:35.361Z",
+      "analyzedAt": "2026-12-31T21:46:09.290Z",
       "commitAt": "2026-12-29T07:55:43Z",
       "branch": "main",
       "language": "TypeScript",
@@ -2582,7 +2582,7 @@
       }
     },
     "jiao77/magpie-board-android": {
-      "analyzedAt": "2026-12-30T21:55:51.901Z",
+      "analyzedAt": "2026-12-31T21:46:23.496Z",
       "commitAt": "2026-12-25T21:06:47Z",
       "branch": "main",
       "language": "JavaScript",
@@ -2613,7 +2613,7 @@
       }
     },
     "jiao77/pixelzju": {
-      "analyzedAt": "2026-12-30T21:55:53.024Z",
+      "analyzedAt": "2026-12-31T21:46:24.474Z",
       "commitAt": "2026-12-22T17:17:15Z",
       "branch": "main",
       "language": "JavaScript",
@@ -2651,7 +2651,7 @@
       }
     },
     "jiao77/zju-dorm-ipv6-tunnel": {
-      "analyzedAt": "2026-12-30T21:55:55.886Z",
+      "analyzedAt": "2026-12-31T21:46:27.170Z",
       "commitAt": "2026-10-13T03:27:06Z",
       "branch": "main",
       "language": "Shell",
@@ -2680,7 +2680,7 @@
       }
     },
     "jnove/zjucoursetrace": {
-      "analyzedAt": "2026-12-30T21:55:56.700Z",
+      "analyzedAt": "2026-12-31T21:46:27.886Z",
       "commitAt": "2026-10-08T02:02:11Z",
       "branch": "main",
       "language": "TypeScript",
@@ -2711,14 +2711,14 @@
         "secrets": null,
         "vulnerabilities": {
           "critical": 7,
-          "high": 115,
+          "high": 121,
           "medium": 83,
-          "low": 26
+          "low": 27
         }
       }
     },
     "kaixuanwang2003/zju-welcome": {
-      "analyzedAt": "2026-12-30T21:56:00.769Z",
+      "analyzedAt": "2026-12-31T21:46:31.088Z",
       "commitAt": "2026-09-20T11:19:03Z",
       "branch": "main",
       "language": "HTML",
@@ -2747,7 +2747,7 @@
       }
     },
     "keldos-li/typora-latex-theme": {
-      "analyzedAt": "2026-12-30T21:56:02.794Z",
+      "analyzedAt": "2026-12-31T21:46:32.872Z",
       "commitAt": "2026-04-26T06:51:32Z",
       "branch": "main",
       "language": "SCSS",
@@ -2776,7 +2776,7 @@
       }
     },
     "kirchhoff114514/ppt_deduplicator": {
-      "analyzedAt": "2026-12-30T21:56:03.673Z",
+      "analyzedAt": "2026-12-31T21:46:33.630Z",
       "commitAt": "2025-12-25T05:33:20Z",
       "branch": "main",
       "language": "Python",
@@ -2807,7 +2807,7 @@
       }
     },
     "kiri603/kirireadest": {
-      "analyzedAt": "2026-12-30T21:56:04.474Z",
+      "analyzedAt": "2026-12-31T21:46:34.585Z",
       "commitAt": "2026-11-18T14:36:04Z",
       "branch": "main",
       "language": "TypeScript",
@@ -2838,14 +2838,14 @@
         "secrets": null,
         "vulnerabilities": {
           "critical": 15,
-          "high": 170,
+          "high": 176,
           "medium": 242,
-          "low": 54
+          "low": 55
         }
       }
     },
     "kiri603/to-sheet-music-skill": {
-      "analyzedAt": "2026-12-30T21:56:20.401Z",
+      "analyzedAt": "2026-12-31T21:46:48.701Z",
       "commitAt": "2026-09-17T02:43:32Z",
       "branch": "main",
       "language": "Python",
@@ -2876,7 +2876,7 @@
       }
     },
     "kitty-in-github/ssinvioce": {
-      "analyzedAt": "2026-12-30T21:56:21.642Z",
+      "analyzedAt": "2026-12-31T21:46:49.611Z",
       "commitAt": "2026-11-17T08:14:43Z",
       "branch": "main",
       "language": "Python",
@@ -2914,7 +2914,7 @@
       }
     },
     "kryptonite309/zju-english-dictation-tool_kry-advanced": {
-      "analyzedAt": "2026-12-30T21:56:27.199Z",
+      "analyzedAt": "2026-12-31T21:47:08.279Z",
       "commitAt": "2026-12-17T15:25:13Z",
       "branch": "main",
       "language": "C#",
@@ -2943,7 +2943,7 @@
       }
     },
     "kylian-08/deepseek_harness_for_windows": {
-      "analyzedAt": "2026-12-30T21:56:31.481Z",
+      "analyzedAt": "2026-12-31T21:47:12.426Z",
       "commitAt": "2026-08-18T03:29:40Z",
       "branch": "master",
       "language": "JavaScript",
@@ -2974,14 +2974,14 @@
         "secrets": null,
         "vulnerabilities": {
           "critical": 3,
-          "high": 71,
+          "high": 73,
           "medium": 63,
           "low": 17
         }
       }
     },
     "laujoe/zhelixun": {
-      "analyzedAt": "2026-12-30T21:56:38.949Z",
+      "analyzedAt": "2026-12-31T21:47:15.187Z",
       "commitAt": "2026-11-09T03:46:07Z",
       "branch": "main",
       "language": "HTML",
@@ -3010,7 +3010,7 @@
       }
     },
     "liljay-h/ai-news-cover": {
-      "analyzedAt": "2026-12-30T21:56:43.434Z",
+      "analyzedAt": "2026-12-31T21:47:18.725Z",
       "commitAt": "2026-12-03T09:43:14Z",
       "branch": "main",
       "language": "JavaScript",
@@ -3041,7 +3041,7 @@
       }
     },
     "lineus/physics-report-cc": {
-      "analyzedAt": "2026-12-30T21:56:45.421Z",
+      "analyzedAt": "2026-12-31T21:47:20.248Z",
       "commitAt": "2026-11-09T16:10:16Z",
       "branch": "main",
       "language": "Python",
@@ -3079,7 +3079,7 @@
       }
     },
     "lineus/zjuam-in": {
-      "analyzedAt": "2026-12-30T21:56:53.200Z",
+      "analyzedAt": "2026-12-31T21:47:28.932Z",
       "commitAt": "2026-11-10T05:11:28Z",
       "branch": "main",
       "language": "JavaScript",
@@ -3110,7 +3110,7 @@
       }
     },
     "liupilot/zju-teacher-rating-helper": {
-      "analyzedAt": "2026-12-30T21:56:54.269Z",
+      "analyzedAt": "2026-12-31T21:47:30.000Z",
       "commitAt": "2026-12-18T12:11:16Z",
       "branch": "main",
       "language": "JavaScript",
@@ -3141,7 +3141,7 @@
       }
     },
     "logicalpha114/crushzju": {
-      "analyzedAt": "2026-12-30T21:55:22.352Z",
+      "analyzedAt": "2026-12-31T21:46:40.253Z",
       "commitAt": "2026-03-28T09:13:27Z",
       "branch": "main",
       "language": "HTML",
@@ -3177,7 +3177,7 @@
       }
     },
     "lokilankaaa/crossflow": {
-      "analyzedAt": "2026-12-30T21:55:25.143Z",
+      "analyzedAt": "2026-12-31T21:46:45.139Z",
       "commitAt": "2026-12-15T04:15:24Z",
       "branch": "main",
       "language": "Rust",
@@ -3213,7 +3213,7 @@
       }
     },
     "ltto123/zju-low-score-course-selection-helper": {
-      "analyzedAt": "2026-12-30T21:55:27.846Z",
+      "analyzedAt": "2026-12-31T21:46:48.502Z",
       "commitAt": "2026-09-14T14:03:27Z",
       "branch": "main",
       "language": null,
@@ -3242,7 +3242,7 @@
       }
     },
     "lucent-snow/neptune-auto-charger": {
-      "analyzedAt": "2026-12-30T21:55:28.495Z",
+      "analyzedAt": "2026-12-31T21:46:49.192Z",
       "commitAt": "2026-11-05T04:09:02Z",
       "branch": "main",
       "language": "Python",
@@ -3280,7 +3280,7 @@
       }
     },
     "lucent-snow/zju-english-dictation-tool": {
-      "analyzedAt": "2026-12-30T21:55:31.469Z",
+      "analyzedAt": "2026-12-31T21:46:51.787Z",
       "commitAt": "2026-01-06T08:02:22Z",
       "branch": "master",
       "language": "Python",
@@ -3311,7 +3311,7 @@
       }
     },
     "lucent-snow/zju-scholar": {
-      "analyzedAt": "2026-12-30T21:55:33.660Z",
+      "analyzedAt": "2026-12-31T21:46:56.459Z",
       "commitAt": "2026-07-29T07:07:34Z",
       "branch": "main",
       "language": "Python",
@@ -3349,7 +3349,7 @@
       }
     },
     "luvssin/aligning-me": {
-      "analyzedAt": "2026-12-30T21:55:39.727Z",
+      "analyzedAt": "2026-12-31T21:46:58.755Z",
       "commitAt": "2026-12-05T07:45:43Z",
       "branch": "main",
       "language": null,
@@ -3378,7 +3378,7 @@
       }
     },
     "lybx-leyw/evergreen-main": {
-      "analyzedAt": "2026-12-30T21:55:40.541Z",
+      "analyzedAt": "2026-12-31T21:46:59.462Z",
       "commitAt": "2026-09-15T07:40:32Z",
       "branch": "v2.0",
       "language": "Dart",
@@ -3407,7 +3407,7 @@
       }
     },
     "lyz20051019/zju_reminder": {
-      "analyzedAt": "2026-12-30T21:55:46.921Z",
+      "analyzedAt": "2026-12-31T21:47:07.944Z",
       "commitAt": "2026-05-01T04:52:18Z",
       "branch": "main",
       "language": "Dart",
@@ -3436,7 +3436,7 @@
       }
     },
     "macanine/zjumihomo-converter": {
-      "analyzedAt": "2026-12-30T21:55:48.625Z",
+      "analyzedAt": "2026-12-31T21:47:09.682Z",
       "commitAt": "2026-12-27T02:50:27Z",
       "branch": "main",
       "language": "JavaScript",
@@ -3474,7 +3474,7 @@
       }
     },
     "maksymilan/zju-resume-template": {
-      "analyzedAt": "2026-12-30T21:55:49.927Z",
+      "analyzedAt": "2026-12-31T21:47:11.073Z",
       "commitAt": "2026-01-10T02:18:42Z",
       "branch": "master",
       "language": "TeX",
@@ -3503,7 +3503,7 @@
       }
     },
     "megrxu/zjureport": {
-      "analyzedAt": "2026-12-30T21:55:52.000Z",
+      "analyzedAt": "2026-12-31T21:47:13.079Z",
       "commitAt": "2026-04-07T02:02:47Z",
       "branch": "master",
       "language": "TeX",
@@ -3532,7 +3532,7 @@
       }
     },
     "memset0/learning-at-zju-helper": {
-      "analyzedAt": "2026-12-30T21:55:52.659Z",
+      "analyzedAt": "2026-12-31T21:47:13.829Z",
       "commitAt": "2026-12-06T20:16:49Z",
       "branch": "master",
       "language": "JavaScript",
@@ -3565,12 +3565,12 @@
           "critical": 1,
           "high": 33,
           "medium": 24,
-          "low": 7
+          "low": 8
         }
       }
     },
     "memset0/zju-project-report-template": {
-      "analyzedAt": "2026-12-30T21:55:54.466Z",
+      "analyzedAt": "2026-12-31T21:47:16.808Z",
       "commitAt": "2025-11-04T04:13:23Z",
       "branch": "master",
       "language": "Typst",
@@ -3599,7 +3599,7 @@
       }
     },
     "meteors27/zju-calendar-maker": {
-      "analyzedAt": "2026-12-30T21:55:55.270Z",
+      "analyzedAt": "2026-12-31T21:47:17.619Z",
       "commitAt": "2023-03-18T14:50:09Z",
       "branch": "main",
       "language": "Python",
@@ -3630,7 +3630,7 @@
       }
     },
     "minhaoli/dsh-zotero-reader": {
-      "analyzedAt": "2026-12-30T21:55:55.920Z",
+      "analyzedAt": "2026-12-31T21:47:18.400Z",
       "commitAt": "2026-12-27T07:43:01Z",
       "branch": "main",
       "language": "JavaScript",
@@ -3661,7 +3661,7 @@
       }
     },
     "mythologyli/iosfakerun": {
-      "analyzedAt": "2026-12-30T21:55:58.819Z",
+      "analyzedAt": "2026-12-31T21:47:22.741Z",
       "commitAt": "2023-12-14T17:16:00Z",
       "branch": "master",
       "language": "C#",
@@ -3690,7 +3690,7 @@
       }
     },
     "mythologyli/zju-connect": {
-      "analyzedAt": "2026-12-30T21:55:59.743Z",
+      "analyzedAt": "2026-12-31T21:47:23.752Z",
       "commitAt": "2026-12-27T07:32:04Z",
       "branch": "main",
       "language": "Go",
@@ -3726,7 +3726,7 @@
       }
     },
     "mythologyli/zju-connect-for-windows": {
-      "analyzedAt": "2026-12-30T21:56:09.993Z",
+      "analyzedAt": "2026-12-31T21:47:39.677Z",
       "commitAt": "2026-03-12T01:38:08Z",
       "branch": "master",
       "language": "C++",
@@ -3757,7 +3757,7 @@
       }
     },
     "mythologyli/zjuconnectforandroid": {
-      "analyzedAt": "2026-12-30T21:56:11.552Z",
+      "analyzedAt": "2026-12-31T21:47:41.161Z",
       "commitAt": "2024-07-28T09:20:27Z",
       "branch": "master",
       "language": "Java",
@@ -3786,7 +3786,7 @@
       }
     },
     "nanoarcheaum/zju_coursecraft": {
-      "analyzedAt": "2026-12-30T21:55:38.495Z",
+      "analyzedAt": "2026-12-31T21:46:56.267Z",
       "commitAt": "2026-09-12T10:03:49Z",
       "branch": "main",
       "language": "JavaScript",
@@ -3817,7 +3817,7 @@
       }
     },
     "nzw806/zju-lecture-summerizer-": {
-      "analyzedAt": "2026-12-30T21:55:40.129Z",
+      "analyzedAt": "2026-12-31T21:46:57.852Z",
       "commitAt": "2026-11-16T06:39:20Z",
       "branch": "main",
       "language": "Python",
@@ -3848,7 +3848,7 @@
       }
     },
     "ouyuanchen/zjucoursehunter": {
-      "analyzedAt": "2026-12-30T21:55:41.012Z",
+      "analyzedAt": "2026-12-31T21:46:58.796Z",
       "commitAt": "2026-03-09T08:52:04Z",
       "branch": "main",
       "language": "Python",
@@ -3886,7 +3886,7 @@
       }
     },
     "pagechen04/ez4connect": {
-      "analyzedAt": "2026-12-30T21:55:44.037Z",
+      "analyzedAt": "2026-12-31T21:47:00.840Z",
       "commitAt": "2026-09-08T05:10:21Z",
       "branch": "master",
       "language": "C++",
@@ -3902,13 +3902,13 @@
         "cppcheck": "Cppcheck 2.19.0"
       },
       "metrics": {
-        "files": 58,
-        "loc": 8408,
-        "functions": 387,
-        "averageComplexity": 4.04,
+        "files": 60,
+        "loc": 8512,
+        "functions": 397,
+        "averageComplexity": 4.01,
         "maxComplexity": 49,
         "highComplexityFunctions": 14,
-        "duplicationPercentage": 2.97,
+        "duplicationPercentage": 2.91,
         "duplicatedBlocks": 33,
         "lintErrors": 8,
         "lintWarnings": 23,
@@ -3917,7 +3917,7 @@
       }
     },
     "panjoel812/zju-english-dictation": {
-      "analyzedAt": "2026-12-30T21:55:46.217Z",
+      "analyzedAt": "2026-12-31T21:47:02.979Z",
       "commitAt": "2026-12-26T08:11:26Z",
       "branch": "master",
       "language": "TypeScript",
@@ -3955,7 +3955,7 @@
       }
     },
     "pannymin/zju-isee-course-ymshao": {
-      "analyzedAt": "2026-12-30T21:56:20.782Z",
+      "analyzedAt": "2026-12-31T21:47:11.934Z",
       "commitAt": "2026-12-11T12:06:32Z",
       "branch": "main",
       "language": "Verilog",
@@ -3984,7 +3984,7 @@
       }
     },
     "paomianpomix/pocaremote": {
-      "analyzedAt": "2026-12-30T21:56:22.827Z",
+      "analyzedAt": "2026-12-31T21:47:14.131Z",
       "commitAt": "2026-12-08T01:20:40Z",
       "branch": "main",
       "language": "JavaScript",
@@ -4022,7 +4022,7 @@
       }
     },
     "paomianpomix/pptassistant-releases": {
-      "analyzedAt": "2026-12-30T21:56:47.930Z",
+      "analyzedAt": "2026-12-31T21:47:33.194Z",
       "commitAt": "2026-11-11T08:57:00Z",
       "branch": "main",
       "language": "C#",
@@ -4051,7 +4051,7 @@
       }
     },
     "peipei233/zju-learning-assistant": {
-      "analyzedAt": "2026-12-30T21:56:49.814Z",
+      "analyzedAt": "2026-12-31T21:47:34.782Z",
       "commitAt": "2026-12-08T07:02:16Z",
       "branch": "main",
       "language": "TypeScript",
@@ -4083,13 +4083,13 @@
         "vulnerabilities": {
           "critical": 1,
           "high": 1,
-          "medium": 38,
+          "medium": 41,
           "low": 1
         }
       }
     },
     "peipei233/zju-score-push-template": {
-      "analyzedAt": "2026-12-30T21:56:57.860Z",
+      "analyzedAt": "2026-12-31T21:47:37.883Z",
       "commitAt": "2023-07-14T05:05:33Z",
       "branch": "main",
       "language": null,
@@ -4118,7 +4118,7 @@
       }
     },
     "pengsida/learning_research": {
-      "analyzedAt": "2026-12-30T21:56:58.628Z",
+      "analyzedAt": "2026-12-31T21:47:38.760Z",
       "commitAt": "2026-10-14T01:30:36Z",
       "branch": "master",
       "language": null,
@@ -4147,7 +4147,7 @@
       }
     },
     "phil-fan/awesome-zju-tools": {
-      "analyzedAt": "2026-12-30T21:56:59.395Z",
+      "analyzedAt": "2026-12-31T21:47:39.442Z",
       "commitAt": "2026-11-29T16:29:38Z",
       "branch": "main",
       "language": "MDX",
@@ -4183,7 +4183,7 @@
       }
     },
     "phil-fan/grs-enhance": {
-      "analyzedAt": "2026-12-30T21:57:01.343Z",
+      "analyzedAt": "2026-12-31T21:47:41.148Z",
       "commitAt": "2026-09-14T10:38:45Z",
       "branch": "main",
       "language": "JavaScript",
@@ -4214,7 +4214,7 @@
       }
     },
     "phil-fan/ppt": {
-      "analyzedAt": "2026-12-30T21:57:02.255Z",
+      "analyzedAt": "2026-12-31T21:47:42.029Z",
       "commitAt": "2026-01-20T16:26:31Z",
       "branch": "main",
       "language": "Ruby",
@@ -4250,7 +4250,7 @@
       }
     },
     "phil-fan/xmindify": {
-      "analyzedAt": "2026-12-30T21:57:04.310Z",
+      "analyzedAt": "2026-12-31T21:47:44.271Z",
       "commitAt": "2026-02-27T04:35:30Z",
       "branch": "main",
       "language": "TypeScript",
@@ -4261,7 +4261,7 @@
       "metrics": null
     },
     "phil-fan/zju-coffee": {
-      "analyzedAt": "2026-12-30T21:57:04.311Z",
+      "analyzedAt": "2026-12-31T21:47:44.272Z",
       "commitAt": "2026-04-06T07:27:24Z",
       "branch": "main",
       "language": "TypeScript",
@@ -4299,7 +4299,7 @@
       }
     },
     "pm25000/dsh-course-selector": {
-      "analyzedAt": "2026-12-30T21:57:09.900Z",
+      "analyzedAt": "2026-12-31T21:47:46.413Z",
       "commitAt": "2026-08-19T04:45:17Z",
       "branch": "main",
       "language": "TypeScript",
@@ -4330,7 +4330,7 @@
       }
     },
     "poco-ai/poco-agent": {
-      "analyzedAt": "2026-12-30T21:57:11.521Z",
+      "analyzedAt": "2026-12-31T21:47:47.615Z",
       "commitAt": "2026-09-22T11:40:25Z",
       "branch": "main",
       "language": "Python",
@@ -4368,7 +4368,7 @@
       }
     },
     "qqsugar2000/awesome-cv-cn": {
-      "analyzedAt": "2026-12-30T21:57:24.947Z",
+      "analyzedAt": "2026-12-31T21:47:56.792Z",
       "commitAt": "2024-10-09T15:15:50Z",
       "branch": "master",
       "language": "TeX",
@@ -4397,7 +4397,7 @@
       }
     },
     "qsctech/zju-icicles": {
-      "analyzedAt": "2026-12-30T21:57:29.519Z",
+      "analyzedAt": "2026-12-31T21:48:00.957Z",
       "commitAt": "2026-09-07T08:18:15Z",
       "branch": "master",
       "language": "HTML",
@@ -4433,7 +4433,7 @@
       }
     },
     "qsctech/zjunet": {
-      "analyzedAt": "2026-12-30T21:55:24.041Z",
+      "analyzedAt": "2026-12-31T21:46:46.785Z",
       "commitAt": "2023-12-21T07:39:53Z",
       "branch": "master",
       "language": "Shell",
@@ -4462,7 +4462,7 @@
       }
     },
     "qychen2001/zju-beamer-template": {
-      "analyzedAt": "2026-12-30T21:55:24.911Z",
+      "analyzedAt": "2026-12-31T21:46:47.715Z",
       "commitAt": "2026-05-09T01:05:52Z",
       "branch": "main",
       "language": "TeX",
@@ -4491,7 +4491,7 @@
       }
     },
     "reedrift/gta-chess": {
-      "analyzedAt": "2026-12-30T21:55:25.815Z",
+      "analyzedAt": "2026-12-31T21:46:48.708Z",
       "commitAt": "2026-12-23T04:20:04Z",
       "branch": "main",
       "language": "JavaScript",
@@ -4529,7 +4529,7 @@
       }
     },
     "roboparty/labweft": {
-      "analyzedAt": "2026-12-30T21:55:50.007Z",
+      "analyzedAt": "2026-12-31T21:46:53.588Z",
       "commitAt": "2026-10-17T06:07:17Z",
       "branch": "main",
       "language": "Python",
@@ -4560,7 +4560,7 @@
       }
     },
     "ryanfcr/zju_course": {
-      "analyzedAt": "2026-12-30T21:55:51.621Z",
+      "analyzedAt": "2026-12-31T21:46:55.067Z",
       "commitAt": "2024-02-29T09:34:53Z",
       "branch": "main",
       "language": "HTML",
@@ -4589,7 +4589,7 @@
       }
     },
     "sciencegradient/shoal": {
-      "analyzedAt": "2026-12-30T21:55:54.451Z",
+      "analyzedAt": "2026-12-31T21:46:57.579Z",
       "commitAt": "2026-12-25T11:39:26Z",
       "branch": "main",
       "language": "Rust",
@@ -4618,14 +4618,14 @@
         "secrets": null,
         "vulnerabilities": {
           "critical": 5,
-          "high": 25,
+          "high": 27,
           "medium": 46,
           "low": 6
         }
       }
     },
     "serein6174/gavel": {
-      "analyzedAt": "2026-12-30T21:56:03.258Z",
+      "analyzedAt": "2026-12-31T21:47:06.188Z",
       "commitAt": "2026-12-14T06:08:31Z",
       "branch": "main",
       "language": "TypeScript",
@@ -4663,7 +4663,7 @@
       }
     },
     "shadyc999/paper2zotero-skill": {
-      "analyzedAt": "2026-12-30T21:56:10.556Z",
+      "analyzedAt": "2026-12-31T21:47:09.140Z",
       "commitAt": "2026-11-21T16:10:08Z",
       "branch": "main",
       "language": "Python",
@@ -4694,7 +4694,7 @@
       }
     },
     "shallowseek-r1/agydex": {
-      "analyzedAt": "2026-12-30T21:56:11.439Z",
+      "analyzedAt": "2026-12-31T21:47:10.058Z",
       "commitAt": "2026-12-12T06:35:56Z",
       "branch": "main",
       "language": "JavaScript",
@@ -4725,7 +4725,7 @@
       }
     },
     "shawhaines/evilscripts": {
-      "analyzedAt": "2026-12-30T21:56:12.674Z",
+      "analyzedAt": "2026-12-31T21:47:11.355Z",
       "commitAt": "2023-03-18T16:39:27Z",
       "branch": "main",
       "language": "JavaScript",
@@ -4756,7 +4756,7 @@
       }
     },
     "shizaishiwo323/yuhu-charger": {
-      "analyzedAt": "2026-12-30T21:56:13.328Z",
+      "analyzedAt": "2026-12-31T21:47:12.156Z",
       "commitAt": "2026-11-20T16:18:54Z",
       "branch": "main",
       "language": "JavaScript",
@@ -4787,7 +4787,7 @@
       }
     },
     "shuenhoy/modern-zju-thesis": {
-      "analyzedAt": "2026-12-30T21:56:14.257Z",
+      "analyzedAt": "2026-12-31T21:47:12.955Z",
       "commitAt": "2026-05-13T10:03:20Z",
       "branch": "master",
       "language": "Typst",
@@ -4816,7 +4816,7 @@
       }
     },
     "silhouette-my/html-in-ppt": {
-      "analyzedAt": "2026-12-30T21:56:14.994Z",
+      "analyzedAt": "2026-12-31T21:47:13.769Z",
       "commitAt": "2026-12-19T08:32:08Z",
       "branch": "main",
       "language": "HTML",
@@ -4845,7 +4845,7 @@
       }
     },
     "sisgloria/zju-23isee-sisgloria": {
-      "analyzedAt": "2026-12-30T21:56:16.223Z",
+      "analyzedAt": "2026-12-31T21:47:15.173Z",
       "commitAt": "2026-12-21T07:02:27Z",
       "branch": "main",
       "language": "VHDL",
@@ -4874,7 +4874,7 @@
       }
     },
     "slowist-lee/website-converter": {
-      "analyzedAt": "2026-12-30T21:56:17.794Z",
+      "analyzedAt": "2026-12-31T21:47:16.818Z",
       "commitAt": "2026-02-23T04:55:48Z",
       "branch": "master",
       "language": "JavaScript",
@@ -4905,7 +4905,7 @@
       }
     },
     "steambird1/amethyst": {
-      "analyzedAt": "2026-12-30T21:56:18.493Z",
+      "analyzedAt": "2026-12-31T21:47:17.611Z",
       "commitAt": "2026-12-20T13:43:34Z",
       "branch": "main",
       "language": "Python",
@@ -4936,7 +4936,7 @@
       }
     },
     "stella617/zju-clock-in": {
-      "analyzedAt": "2026-12-30T21:56:19.269Z",
+      "analyzedAt": "2026-12-31T21:47:18.395Z",
       "commitAt": "2021-05-22T13:40:18Z",
       "branch": "master",
       "language": "Python",
@@ -4967,7 +4967,7 @@
       }
     },
     "stevenstg/obsidian-cc98-publish": {
-      "analyzedAt": "2026-12-30T21:56:20.063Z",
+      "analyzedAt": "2026-12-31T21:47:19.221Z",
       "commitAt": "2026-10-19T12:54:54Z",
       "branch": "main",
       "language": "TypeScript",
@@ -5005,7 +5005,7 @@
       }
     },
     "subconv/zju-rule": {
-      "analyzedAt": "2026-12-30T21:56:21.418Z",
+      "analyzedAt": "2026-12-31T21:47:20.745Z",
       "commitAt": "2026-12-25T20:07:05Z",
       "branch": "main",
       "language": "Python",
@@ -5036,7 +5036,7 @@
       }
     },
     "sun-elysiachlorotica/elysiabuddy": {
-      "analyzedAt": "2026-12-30T21:56:22.905Z",
+      "analyzedAt": "2026-12-31T21:47:22.321Z",
       "commitAt": "2026-12-28T00:35:56Z",
       "branch": "main",
       "language": "Python",
@@ -5074,7 +5074,7 @@
       }
     },
     "team-s2/ctf_summer_courses": {
-      "analyzedAt": "2026-12-30T21:55:42.338Z",
+      "analyzedAt": "2026-12-31T21:46:50.711Z",
       "commitAt": "2026-07-29T15:14:36Z",
       "branch": "master",
       "language": "CSS",
@@ -5103,7 +5103,7 @@
       }
     },
     "thenetadmin/zjuthesis": {
-      "analyzedAt": "2026-12-30T21:55:43.652Z",
+      "analyzedAt": "2026-12-31T21:46:52.423Z",
       "commitAt": "2025-12-08T05:41:41Z",
       "branch": "master",
       "language": "TeX",
@@ -5132,7 +5132,7 @@
       }
     },
     "tixxin/fuyu": {
-      "analyzedAt": "2026-12-30T21:55:44.389Z",
+      "analyzedAt": "2026-12-31T21:46:53.467Z",
       "commitAt": "2026-12-29T09:04:11Z",
       "branch": "main",
       "language": "Rust",
@@ -5148,27 +5148,27 @@
         "osv-scanner": "osv-scanner version: 2.7.0\nosv-scalibr version: 0.5.3\ncommit: n/a\nbuilt at: n/a"
       },
       "metrics": {
-        "files": 12149,
-        "loc": 1536269,
-        "functions": 173042,
-        "averageComplexity": 2.57,
-        "maxComplexity": 178,
-        "highComplexityFunctions": 2941,
-        "duplicationPercentage": 9.99,
-        "duplicatedBlocks": 11812,
+        "files": 2489970,
+        "loc": 2489970,
+        "functions": 0,
+        "averageComplexity": null,
+        "maxComplexity": null,
+        "highComplexityFunctions": null,
+        "duplicationPercentage": 9.98,
+        "duplicatedBlocks": 11832,
         "lintErrors": null,
         "lintWarnings": null,
         "secrets": null,
         "vulnerabilities": {
           "critical": 0,
-          "high": 9,
-          "medium": 49,
-          "low": 2
+          "high": 17,
+          "medium": 55,
+          "low": 3
         }
       }
     },
     "tonycrane/practicalskillstutorial": {
-      "analyzedAt": "2026-12-30T21:57:00.477Z",
+      "analyzedAt": "2026-12-31T21:48:49.224Z",
       "commitAt": "2024-05-27T14:11:11Z",
       "branch": "master",
       "language": "Markdown",
@@ -5197,7 +5197,7 @@
       }
     },
     "tonycrane/slide-template": {
-      "analyzedAt": "2026-12-30T21:57:07.583Z",
+      "analyzedAt": "2026-12-31T21:48:57.937Z",
       "commitAt": "2024-07-11T18:36:37Z",
       "branch": "master",
       "language": "Markdown",
@@ -5226,7 +5226,7 @@
       }
     },
     "too-difficult-to-study/zju_blind_review_monitor": {
-      "analyzedAt": "2026-12-30T21:57:10.716Z",
+      "analyzedAt": "2026-12-31T21:49:02.871Z",
       "commitAt": "2026-04-27T02:46:28Z",
       "branch": "main",
       "language": "HTML",
@@ -5255,7 +5255,7 @@
       }
     },
     "upupming/new-grad-positions": {
-      "analyzedAt": "2026-12-30T21:57:13.330Z",
+      "analyzedAt": "2026-12-31T21:49:05.752Z",
       "commitAt": "2023-02-04T03:28:53Z",
       "branch": "main",
       "language": "TypeScript",
@@ -5286,14 +5286,14 @@
         "secrets": null,
         "vulnerabilities": {
           "critical": 3,
-          "high": 79,
+          "high": 81,
           "medium": 65,
           "low": 10
         }
       }
     },
     "upupming/zhr-action-demo": {
-      "analyzedAt": "2026-12-30T21:57:18.508Z",
+      "analyzedAt": "2026-12-31T21:49:10.310Z",
       "commitAt": "2023-01-02T10:00:07Z",
       "branch": "main",
       "language": null,
@@ -5322,7 +5322,7 @@
       }
     },
     "upupming/zju-grs-ics": {
-      "analyzedAt": "2026-12-30T21:57:19.169Z",
+      "analyzedAt": "2026-12-31T21:49:11.238Z",
       "commitAt": "2022-09-19T13:25:04Z",
       "branch": "master",
       "language": "TypeScript",
@@ -5360,7 +5360,7 @@
       }
     },
     "vita0818/cc98-searchplus": {
-      "analyzedAt": "2026-12-30T21:57:22.207Z",
+      "analyzedAt": "2026-12-31T21:49:13.971Z",
       "commitAt": "2026-08-22T03:46:52Z",
       "branch": "main",
       "language": "TypeScript",
@@ -5398,7 +5398,7 @@
       }
     },
     "vvirgooo2/auto-video-tronclass-zju": {
-      "analyzedAt": "2026-12-30T21:57:23.576Z",
+      "analyzedAt": "2026-12-31T21:49:20.175Z",
       "commitAt": "2023-09-23T06:32:00Z",
       "branch": "main",
       "language": "JavaScript",
@@ -5429,7 +5429,7 @@
       }
     },
     "wdtjm/zta": {
-      "analyzedAt": "2026-12-30T21:57:24.296Z",
+      "analyzedAt": "2026-12-31T21:49:21.360Z",
       "commitAt": "2025-02-09T06:02:28Z",
       "branch": "master",
       "language": "Vue",
@@ -5460,12 +5460,12 @@
           "critical": 5,
           "high": 126,
           "medium": 108,
-          "low": 23
+          "low": 24
         }
       }
     },
     "wei-liping/echomate": {
-      "analyzedAt": "2026-12-30T21:57:26.986Z",
+      "analyzedAt": "2026-12-31T21:49:26.154Z",
       "commitAt": "2026-03-24T10:18:47Z",
       "branch": "main",
       "language": "Python",
@@ -5503,7 +5503,7 @@
       }
     },
     "windingwind/zotero-actions-tags": {
-      "analyzedAt": "2026-12-30T21:57:31.207Z",
+      "analyzedAt": "2026-12-31T21:49:34.955Z",
       "commitAt": "2026-12-28T13:21:08Z",
       "branch": "master",
       "language": "TypeScript",
@@ -5541,7 +5541,7 @@
       }
     },
     "windingwind/zotero-better-notes": {
-      "analyzedAt": "2026-12-30T21:57:34.121Z",
+      "analyzedAt": "2026-12-31T21:49:39.461Z",
       "commitAt": "2026-12-28T13:20:35Z",
       "branch": "master",
       "language": "TypeScript",
@@ -5579,7 +5579,7 @@
       }
     },
     "windingwind/zotero-pdf-translate": {
-      "analyzedAt": "2026-12-30T21:58:00.233Z",
+      "analyzedAt": "2026-12-31T21:50:23.485Z",
       "commitAt": "2026-12-28T13:37:56Z",
       "branch": "main",
       "language": "TypeScript",
@@ -5617,7 +5617,7 @@
       }
     },
     "wuheshidaozod/chaoxing-courseware-downloader": {
-      "analyzedAt": "2026-12-30T21:58:02.132Z",
+      "analyzedAt": "2026-12-31T21:50:26.460Z",
       "commitAt": "2026-11-11T03:52:30Z",
       "branch": "main",
       "language": "JavaScript",
@@ -5648,7 +5648,7 @@
       }
     },
     "wuheshidaozod/zju-courseware-download": {
-      "analyzedAt": "2026-12-30T21:58:02.859Z",
+      "analyzedAt": "2026-12-31T21:50:27.497Z",
       "commitAt": "2026-10-26T13:21:07Z",
       "branch": "main",
       "language": "JavaScript",
@@ -5679,7 +5679,7 @@
       }
     },
     "x-t-e-r/zotero-mcp-neo": {
-      "analyzedAt": "2026-12-30T21:58:03.538Z",
+      "analyzedAt": "2026-12-31T21:50:28.429Z",
       "commitAt": "2026-04-09T07:52:41Z",
       "branch": "main",
       "language": "TypeScript",
@@ -5712,12 +5712,12 @@
           "critical": 1,
           "high": 49,
           "medium": 23,
-          "low": 2
+          "low": 3
         }
       }
     },
     "xecades/markdown-it-typst": {
-      "analyzedAt": "2026-12-30T21:58:15.773Z",
+      "analyzedAt": "2026-12-31T21:50:36.094Z",
       "commitAt": "2025-05-01T08:02:52Z",
       "branch": "main",
       "language": "TypeScript",
@@ -5755,7 +5755,7 @@
       }
     },
     "xecades/zju-ical-py": {
-      "analyzedAt": "2026-12-30T21:55:43.258Z",
+      "analyzedAt": "2026-12-31T21:46:45.714Z",
       "commitAt": "2026-09-17T08:46:32Z",
       "branch": "main",
       "language": "Python",
@@ -5793,7 +5793,7 @@
       }
     },
     "xhacker/zju-jwb-to-icalendar": {
-      "analyzedAt": "2026-12-30T21:55:50.754Z",
+      "analyzedAt": "2026-12-31T21:47:04.660Z",
       "commitAt": "2017-08-06T09:24:23Z",
       "branch": "master",
       "language": "Python",
@@ -5824,7 +5824,7 @@
       }
     },
     "xi2p/zju-motis": {
-      "analyzedAt": "2026-12-30T21:55:51.555Z",
+      "analyzedAt": "2026-12-31T21:47:05.367Z",
       "commitAt": "2025-03-04T09:53:29Z",
       "branch": "master",
       "language": "Python",
@@ -5855,7 +5855,7 @@
       }
     },
     "xuanzhizheng/zju-23isee-cognis": {
-      "analyzedAt": "2026-12-30T21:55:52.507Z",
+      "analyzedAt": "2026-12-31T21:47:06.175Z",
       "commitAt": "2026-11-08T09:39:14Z",
       "branch": "main",
       "language": "C",
@@ -5879,14 +5879,14 @@
         "highComplexityFunctions": 543,
         "duplicationPercentage": 50.18,
         "duplicatedBlocks": 10888,
-        "lintErrors": 300,
-        "lintWarnings": 1997,
+        "lintErrors": 293,
+        "lintWarnings": 1940,
         "secrets": null,
         "vulnerabilities": null
       }
     },
     "xxone111/zju-notes-assistant": {
-      "analyzedAt": "2026-12-30T21:57:36.831Z",
+      "analyzedAt": "2026-12-31T21:48:54.548Z",
       "commitAt": "2026-10-11T10:52:05Z",
       "branch": "main",
       "language": "JavaScript",
@@ -5917,7 +5917,7 @@
       }
     },
     "xzzd-pro/xzzd-pro": {
-      "analyzedAt": "2026-12-30T21:57:37.867Z",
+      "analyzedAt": "2026-12-31T21:48:55.420Z",
       "commitAt": "2026-12-27T03:32:54Z",
       "branch": "master",
       "language": "TypeScript",
@@ -5955,7 +5955,7 @@
       }
     },
     "yangshu233-snow/cc98-live-better": {
-      "analyzedAt": "2026-12-30T21:57:41.879Z",
+      "analyzedAt": "2026-12-31T21:48:59.417Z",
       "commitAt": "2026-05-28T05:18:38Z",
       "branch": "main",
       "language": "TypeScript",
@@ -5993,7 +5993,7 @@
       }
     },
     "yangshu233-snow/learning_at_zju_third_client": {
-      "analyzedAt": "2026-12-30T21:57:44.602Z",
+      "analyzedAt": "2026-12-31T21:49:01.832Z",
       "commitAt": "2026-11-08T15:04:52Z",
       "branch": "main",
       "language": "Python",
@@ -6024,7 +6024,7 @@
       }
     },
     "ydsgflash/open-practice": {
-      "analyzedAt": "2026-12-30T21:57:45.544Z",
+      "analyzedAt": "2026-12-31T21:49:02.696Z",
       "commitAt": "2026-12-01T03:28:39Z",
       "branch": "main",
       "language": "HTML",
@@ -6053,7 +6053,7 @@
       }
     },
     "yhwu-is/computer-system-start-from-a-newbie": {
-      "analyzedAt": "2026-12-30T21:57:46.461Z",
+      "analyzedAt": "2026-12-31T21:49:03.505Z",
       "commitAt": "2023-04-23T15:40:43Z",
       "branch": "main",
       "language": "CSS",
@@ -6082,7 +6082,7 @@
       }
     },
     "yhwu-is/linear-algebra-left-undone": {
-      "analyzedAt": "2026-12-30T21:57:47.276Z",
+      "analyzedAt": "2026-12-31T21:49:04.224Z",
       "commitAt": "2026-11-11T10:19:00Z",
       "branch": "new",
       "language": "TeX",
@@ -6111,7 +6111,7 @@
       }
     },
     "yidanpan/zju-credit-filter": {
-      "analyzedAt": "2026-12-30T21:57:48.538Z",
+      "analyzedAt": "2026-12-31T21:49:05.355Z",
       "commitAt": "2026-12-28T10:41:04Z",
       "branch": "main",
       "language": "JavaScript",
@@ -6142,7 +6142,7 @@
       }
     },
     "yifengfang-rfl/english_reciting": {
-      "analyzedAt": "2026-12-30T21:57:49.359Z",
+      "analyzedAt": "2026-12-31T21:49:06.152Z",
       "commitAt": "2026-08-22T17:35:09Z",
       "branch": "main",
       "language": "Dart",
@@ -6171,7 +6171,7 @@
       }
     },
     "yinze00/zju-opt": {
-      "analyzedAt": "2026-12-30T21:57:53.633Z",
+      "analyzedAt": "2026-12-31T21:49:11.093Z",
       "commitAt": "2020-05-13T05:33:34Z",
       "branch": "master",
       "language": "C",
@@ -6202,7 +6202,7 @@
       }
     },
     "yujxzjcn/hidesign": {
-      "analyzedAt": "2026-12-30T21:57:55.221Z",
+      "analyzedAt": "2026-12-31T21:49:12.613Z",
       "commitAt": "2026-12-29T03:12:05Z",
       "branch": "main",
       "language": "TypeScript",
@@ -6220,16 +6220,16 @@
         "osv-scanner": "osv-scanner version: 2.7.0\nosv-scalibr version: 0.5.3\ncommit: n/a\nbuilt at: n/a"
       },
       "metrics": {
-        "files": 288,
-        "loc": 277514,
-        "functions": 15988,
-        "averageComplexity": 3.98,
-        "maxComplexity": 440,
-        "highComplexityFunctions": 784,
-        "duplicationPercentage": 8.32,
-        "duplicatedBlocks": 2333,
+        "files": 313,
+        "loc": 301607,
+        "functions": 17237,
+        "averageComplexity": 4.05,
+        "maxComplexity": 460,
+        "highComplexityFunctions": 866,
+        "duplicationPercentage": 8.15,
+        "duplicatedBlocks": 2481,
         "lintErrors": 0,
-        "lintWarnings": 182,
+        "lintWarnings": 219,
         "secrets": null,
         "vulnerabilities": {
           "critical": 5,
@@ -6240,7 +6240,7 @@
       }
     },
     "z7777777zz/7note": {
-      "analyzedAt": "2026-12-30T21:58:09.429Z",
+      "analyzedAt": "2026-12-31T21:49:29.440Z",
       "commitAt": "2026-12-27T13:53:38Z",
       "branch": "main",
       "language": "TypeScript",
@@ -6271,7 +6271,7 @@
       }
     },
     "zack-will/interleaf": {
-      "analyzedAt": "2026-12-30T21:58:11.286Z",
+      "analyzedAt": "2026-12-31T21:49:30.999Z",
       "commitAt": "2026-12-06T04:52:03Z",
       "branch": "main",
       "language": "JavaScript",
@@ -6302,14 +6302,14 @@
         "secrets": null,
         "vulnerabilities": {
           "critical": 14,
-          "high": 137,
+          "high": 139,
           "medium": 178,
-          "low": 41
+          "low": 45
         }
       }
     },
     "zarad0x/openclaw-zju-skills": {
-      "analyzedAt": "2026-12-30T21:58:52.555Z",
+      "analyzedAt": "2026-12-31T21:50:27.066Z",
       "commitAt": "2026-03-31T09:47:35Z",
       "branch": "main",
       "language": null,
@@ -6338,7 +6338,7 @@
       }
     },
     "zenith-shadow-x/zju-learning-reminder": {
-      "analyzedAt": "2026-12-30T21:58:53.367Z",
+      "analyzedAt": "2026-12-31T21:50:27.866Z",
       "commitAt": "2026-04-28T12:43:55Z",
       "branch": "main",
       "language": "JavaScript",
@@ -6369,7 +6369,7 @@
       }
     },
     "zhangyc0/zju-course-selection": {
-      "analyzedAt": "2026-12-30T21:58:54.165Z",
+      "analyzedAt": "2026-12-31T21:50:28.671Z",
       "commitAt": "2021-08-13T16:13:28Z",
       "branch": "main",
       "language": "Python",
@@ -6400,7 +6400,7 @@
       }
     },
     "zjjncsn/markdown-to-ubb": {
-      "analyzedAt": "2026-12-30T21:55:57.684Z",
+      "analyzedAt": "2026-12-31T21:46:49.394Z",
       "commitAt": "2026-06-16T08:42:36Z",
       "branch": "main",
       "language": "Vue",
@@ -6436,7 +6436,7 @@
       }
     },
     "zjjncsn/zju-autologin-go": {
-      "analyzedAt": "2026-12-30T21:56:00.027Z",
+      "analyzedAt": "2026-12-31T21:46:51.759Z",
       "commitAt": "2026-12-08T07:20:59Z",
       "branch": "main",
       "language": "Go",
@@ -6472,7 +6472,7 @@
       }
     },
     "zju-cc98/cc98-pwa": {
-      "analyzedAt": "2026-12-30T21:56:08.031Z",
+      "analyzedAt": "2026-12-31T21:46:58.342Z",
       "commitAt": "2024-05-09T13:15:59Z",
       "branch": "dev",
       "language": "TypeScript",
@@ -6503,14 +6503,14 @@
         "secrets": null,
         "vulnerabilities": {
           "critical": 30,
-          "high": 168,
+          "high": 170,
           "medium": 118,
           "low": 39
         }
       }
     },
     "zju-cc98/forum": {
-      "analyzedAt": "2026-12-30T21:56:12.526Z",
+      "analyzedAt": "2026-12-31T21:47:02.489Z",
       "commitAt": "2026-11-04T06:55:02Z",
       "branch": "main",
       "language": "TypeScript",
@@ -6541,14 +6541,14 @@
         "secrets": null,
         "vulnerabilities": {
           "critical": 12,
-          "high": 127,
+          "high": 129,
           "medium": 129,
           "low": 41
         }
       }
     },
     "zju-charger/zju-charger": {
-      "analyzedAt": "2026-12-30T21:56:21.686Z",
+      "analyzedAt": "2026-12-31T21:47:14.023Z",
       "commitAt": "2026-03-11T09:19:56Z",
       "branch": "main",
       "language": "Python",
@@ -6586,7 +6586,7 @@
       }
     },
     "zju-eesuad/eestudy-place": {
-      "analyzedAt": "2026-12-30T21:56:29.494Z",
+      "analyzedAt": "2026-12-31T21:47:16.706Z",
       "commitAt": "2026-07-08T05:19:52Z",
       "branch": "main",
       "language": "CSS",
@@ -6606,8 +6606,8 @@
         "averageComplexity": 2.73,
         "maxComplexity": 8,
         "highComplexityFunctions": 0,
-        "duplicationPercentage": 97.43,
-        "duplicatedBlocks": 385,
+        "duplicationPercentage": 96.97,
+        "duplicatedBlocks": 384,
         "lintErrors": null,
         "lintWarnings": null,
         "secrets": null,
@@ -6615,7 +6615,7 @@
       }
     },
     "zju-fast-lab/ego-planner": {
-      "analyzedAt": "2026-12-30T21:56:31.674Z",
+      "analyzedAt": "2026-12-31T21:47:18.510Z",
       "commitAt": "2025-03-08T09:23:46Z",
       "branch": "master",
       "language": "C++",
@@ -6646,7 +6646,7 @@
       }
     },
     "zju-fast-lab/ego-planner-swarm": {
-      "analyzedAt": "2026-12-30T21:56:38.690Z",
+      "analyzedAt": "2026-12-31T21:47:25.269Z",
       "commitAt": "2025-03-08T09:21:50Z",
       "branch": "master",
       "language": "C++",
@@ -6677,7 +6677,7 @@
       }
     },
     "zju-fast-lab/fast-drone-250": {
-      "analyzedAt": "2026-12-30T21:56:46.660Z",
+      "analyzedAt": "2026-12-31T21:47:33.239Z",
       "commitAt": "2022-11-09T08:02:20Z",
       "branch": "master",
       "language": "C++",
@@ -6708,7 +6708,7 @@
       }
     },
     "zju-fast-lab/gcopter": {
-      "analyzedAt": "2026-12-30T21:57:16.697Z",
+      "analyzedAt": "2026-12-31T21:48:02.502Z",
       "commitAt": "2023-06-06T15:15:32Z",
       "branch": "main",
       "language": "C++",
@@ -6739,7 +6739,7 @@
       }
     },
     "zju-fast-lab/primitive-planner": {
-      "analyzedAt": "2026-12-30T21:57:20.274Z",
+      "analyzedAt": "2026-12-31T21:48:06.077Z",
       "commitAt": "2026-08-26T07:53:25Z",
       "branch": "main",
       "language": "C++",
@@ -6770,7 +6770,7 @@
       }
     },
     "zju-isee/zju-isee": {
-      "analyzedAt": "2026-12-30T21:57:26.394Z",
+      "analyzedAt": "2026-12-31T21:48:11.979Z",
       "commitAt": "2023-12-05T16:11:11Z",
       "branch": "master",
       "language": "Jupyter Notebook",
@@ -6806,7 +6806,7 @@
       }
     },
     "zju-llms/openstory": {
-      "analyzedAt": "2026-12-30T21:57:53.034Z",
+      "analyzedAt": "2026-12-31T21:48:40.042Z",
       "commitAt": "2026-08-19T04:52:05Z",
       "branch": "main",
       "language": "Python",
@@ -6837,7 +6837,7 @@
       }
     },
     "zju-r/zjutimetable": {
-      "analyzedAt": "2026-12-30T21:57:58.254Z",
+      "analyzedAt": "2026-12-31T21:48:44.568Z",
       "commitAt": "2024-06-05T15:20:07Z",
       "branch": "main",
       "language": "HTML",
@@ -6866,7 +6866,7 @@
       }
     },
     "zju-real/polaris": {
-      "analyzedAt": "2026-12-30T21:57:59.689Z",
+      "analyzedAt": "2026-12-31T21:48:45.629Z",
       "commitAt": "2026-11-30T18:49:50Z",
       "branch": "main",
       "language": "Python",
@@ -6904,7 +6904,7 @@
       }
     },
     "zju-sec/cianalyser": {
-      "analyzedAt": "2026-12-30T21:58:19.473Z",
+      "analyzedAt": "2026-12-31T21:49:01.728Z",
       "commitAt": "2023-03-13T11:10:50Z",
       "branch": "main",
       "language": "Go",
@@ -6940,7 +6940,7 @@
       }
     },
     "zju-turing/turingcourses": {
-      "analyzedAt": "2026-12-30T21:58:37.477Z",
+      "analyzedAt": "2026-12-31T21:49:18.687Z",
       "commitAt": "2026-12-24T17:03:45Z",
       "branch": "master",
       "language": "Markdown",
@@ -6976,7 +6976,7 @@
       }
     },
     "zju-zh-dsh/hangzhou-iphone-location": {
-      "analyzedAt": "2026-12-30T21:58:40.462Z",
+      "analyzedAt": "2026-12-31T21:49:21.441Z",
       "commitAt": "2026-11-24T05:16:04Z",
       "branch": "main",
       "language": "Java",
@@ -7005,7 +7005,7 @@
       }
     },
     "zju3dv/4k4d": {
-      "analyzedAt": "2026-12-30T21:58:44.885Z",
+      "analyzedAt": "2026-12-31T21:49:25.788Z",
       "commitAt": "2026-09-15T07:34:02Z",
       "branch": "main",
       "language": "Python",
@@ -7043,7 +7043,7 @@
       }
     },
     "zju3dv/easymocap": {
-      "analyzedAt": "2026-12-30T21:58:51.705Z",
+      "analyzedAt": "2026-12-31T21:49:32.163Z",
       "commitAt": "2026-09-15T07:34:02Z",
       "branch": "master",
       "language": "Python",
@@ -7081,7 +7081,7 @@
       }
     },
     "zju3dv/gvhmr": {
-      "analyzedAt": "2026-12-30T21:55:16.507Z",
+      "analyzedAt": "2026-12-31T21:46:43.524Z",
       "commitAt": "2026-12-14T04:21:37Z",
       "branch": "main",
       "language": "Jupyter Notebook",
@@ -7117,7 +7117,7 @@
       }
     },
     "zju3dv/loftr": {
-      "analyzedAt": "2026-12-30T21:55:21.499Z",
+      "analyzedAt": "2026-12-31T21:46:46.869Z",
       "commitAt": "2023-08-03T06:04:38Z",
       "branch": "master",
       "language": "Jupyter Notebook",
@@ -7153,7 +7153,7 @@
       }
     },
     "zju3dv/physstudio": {
-      "analyzedAt": "2026-12-30T21:55:33.292Z",
+      "analyzedAt": "2026-12-31T21:46:55.356Z",
       "commitAt": "2026-12-26T04:01:14Z",
       "branch": "main",
       "language": "Python",
@@ -7184,7 +7184,7 @@
       }
     },
     "zjuchalaoshi/chalaoshi": {
-      "analyzedAt": "2026-12-30T21:55:36.913Z",
+      "analyzedAt": "2026-12-31T21:47:00.812Z",
       "commitAt": "2025-08-18T16:33:43Z",
       "branch": "main",
       "language": null,
@@ -7213,7 +7213,7 @@
       }
     },
     "zjusct/hpc101": {
-      "analyzedAt": "2026-12-30T21:55:37.612Z",
+      "analyzedAt": "2026-12-31T21:47:01.519Z",
       "commitAt": "2026-09-02T11:21:08Z",
       "branch": "main",
       "language": "C",
@@ -7251,7 +7251,7 @@
       }
     },
     "zjusct/mirror-front": {
-      "analyzedAt": "2026-12-30T21:55:41.662Z",
+      "analyzedAt": "2026-12-31T21:47:07.186Z",
       "commitAt": "2026-12-24T10:50:15Z",
       "branch": "main",
       "language": "TypeScript",
@@ -7289,7 +7289,7 @@
       }
     },
     "zjusct/mirrorsdotnet": {
-      "analyzedAt": "2026-12-30T21:55:44.520Z",
+      "analyzedAt": "2026-12-31T21:47:09.623Z",
       "commitAt": "2025-04-29T03:17:28Z",
       "branch": "master",
       "language": "C#",
@@ -7300,7 +7300,7 @@
       "metrics": null
     },
     "zjusct/mirrorz-shim": {
-      "analyzedAt": "2026-12-30T21:55:44.611Z",
+      "analyzedAt": "2026-12-31T21:47:09.623Z",
       "commitAt": "2023-12-20T07:38:14Z",
       "branch": "main",
       "language": "Go",
